@@ -128,7 +128,9 @@ nav:
   - "Models & Optimization":
     - Overview: 03-models-optimization/index.md
     - "The dataset": 03-models-optimization/dataset.md
-    - "Fit": 03-models-optimization/week-05-linear-models.md
+    - "How linear models work": 03-models-optimization/linear-models.md
+    - "How tree-based models work": 03-models-optimization/tree-models.md   # ← add
+    - "Linear models": 03-models-optimization/week-05-linear-models.md
 
   - "Representation & Systems":
     - Overview: 04-representation-systems/index.md
