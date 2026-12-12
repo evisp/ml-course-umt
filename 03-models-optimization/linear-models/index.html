@@ -2956,50 +2956,10 @@
 </tbody>
 </table>
 <p>Average miss: <strong>€23.12</strong>.</p>
-<p>Now guess again. Start lower, charge more per guest: €40 plus €30 a guest.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: right;">Guests</th>
-<th style="text-align: right;">Predicted</th>
-<th style="text-align: right;">Actual</th>
-<th style="text-align: right;">Off by</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">€100.00</td>
-<td style="text-align: right;">€95.38</td>
-<td style="text-align: right;">+4.62</td>
-</tr>
-<tr>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">€100.00</td>
-<td style="text-align: right;">€107.00</td>
-<td style="text-align: right;">−7.00</td>
-</tr>
-<tr>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">€160.00</td>
-<td style="text-align: right;">€210.00</td>
-<td style="text-align: right;">−50.00</td>
-</tr>
-<tr>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">€130.00</td>
-<td style="text-align: right;">€169.00</td>
-<td style="text-align: right;">−39.00</td>
-</tr>
-<tr>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">€100.00</td>
-<td style="text-align: right;">€100.00</td>
-<td style="text-align: right;">0.00</td>
-</tr>
-</tbody>
-</table>
-<p>Average miss: <strong>€20.12</strong>. Better.</p>
+<p>Now guess again. Start lower, charge more per guest: €40 plus €30 a guest. Average miss: <strong>€20.12</strong>. Better.</p>
+<p><img alt="Two guesses and the fitted line, with each booking's miss drawn as a stick" src="../../assets/images/03-models-optimization/ref-linear-fit-light.svg#only-light" />
+<img alt="Two guesses and the fitted line, with each booking's miss drawn as a stick" src="../../assets/images/03-models-optimization/ref-linear-fit-dark.svg#only-dark" /></p>
+<p>Each stick is one booking's miss. A better guess makes the sticks shorter on average. The third panel is where a proper search ends up for these five bookings: an average miss of €5.88.</p>
 <p>You have just done three things with names:</p>
 <ul>
 <li>the rule <code>€40 + €30 × guests</code> is a <strong>model</strong></li>
@@ -3125,45 +3085,9 @@ w = (X^\top X)^{-1} X^\top y
 <p>Cancellation is yes or no, so try the same machine on it and watch it break.</p>
 <p>A weighted sum of columns can come out as −400 or 1,300. A probability cannot. So you cannot use the total directly — you have to squash it into the range 0 to 1 first.</p>
 <p>The squashing function takes any number and returns something between 0 and 1. Large positive numbers go to nearly 1, large negative numbers go to nearly 0, and zero goes to exactly 0.5:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: right;">Weighted sum</th>
-<th style="text-align: right;">Comes out as</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: right;">−4</td>
-<td style="text-align: right;">0.02</td>
-</tr>
-<tr>
-<td style="text-align: right;">−2</td>
-<td style="text-align: right;">0.12</td>
-</tr>
-<tr>
-<td style="text-align: right;">−1</td>
-<td style="text-align: right;">0.27</td>
-</tr>
-<tr>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0.50</td>
-</tr>
-<tr>
-<td style="text-align: right;">+1</td>
-<td style="text-align: right;">0.73</td>
-</tr>
-<tr>
-<td style="text-align: right;">+2</td>
-<td style="text-align: right;">0.88</td>
-</tr>
-<tr>
-<td style="text-align: right;">+4</td>
-<td style="text-align: right;">0.98</td>
-</tr>
-</tbody>
-</table>
-<p>That is the whole difference. Same weighted sum, pushed through that table.</p>
+<p><img alt="A straight line runs past 0 and 1; the S-curve squashes the same weighted sum into range" src="../../assets/images/03-models-optimization/ref-logistic-squash-light.svg#only-light" />
+<img alt="A straight line runs past 0 and 1; the S-curve squashes the same weighted sum into range" src="../../assets/images/03-models-optimization/ref-logistic-squash-dark.svg#only-dark" /></p>
+<p>That is the whole difference. Same weighted sum, pushed through that curve. A few values are worth knowing by heart: a sum of 0 gives 0.50, ±2 gives 0.12 or 0.88, and by ±4 you are already at 0.02 or 0.98.</p>
 <h3 id="what-it-is-actually-doing_1">What it is actually doing<a class="headerlink" href="#what-it-is-actually-doing_1" title="Permanent link">&para;</a></h3>
 <p>The squashing function is the <strong>sigmoid</strong>, <span class="arithmatex">\(\sigma(z) = 1/(1+e^{-z})\)</span>, and the weighted sum <span class="arithmatex">\(z\)</span> is not a probability — it is the <strong>log-odds</strong>.</p>
 <p>Odds are the probability of the thing divided by the probability of not-it. A 25% chance is odds of 1 to 3, or 0.33. Logistic regression is linear in the <em>logarithm</em> of those odds, which is what makes the coefficients readable: exponentiate one, and you get a multiplier on odds.</p>
@@ -3344,6 +3268,8 @@ w = (X^\top X)^{-1} X^\top y
 </tr>
 </tbody>
 </table>
+<p><img alt="As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time" src="../../assets/images/03-models-optimization/ref-regularisation-paths-light.svg#only-light" />
+<img alt="As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time" src="../../assets/images/03-models-optimization/ref-regularisation-paths-dark.svg#only-dark" /></p>
 <p>Lasso's ability to zero a coefficient outright makes it a feature selector: fit it, look at what survived, and you have a shorter list of columns. Ridge never does this — it will give a useless column a tiny coefficient rather than no coefficient.</p>
 <details class="note">
 <summary>Why lasso zeroes and ridge does not</summary>
@@ -3538,7 +3464,7 @@ w = (X^\top X)^{-1} X^\top y
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 23, 2026 11:17:53 UTC">November 23, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 12, 2026 09:30:40 UTC">December 12, 2026</span>
   </span>
 
     
