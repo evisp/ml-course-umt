@@ -56,6 +56,11 @@ One question, and instead of one useless 40% you have two groups that are each m
 
 Keep going. Take the six on the left and split them again — on nights, on deposit type, on anything. Take the four on the right and do the same. Stop when a group is too small to be worth splitting, or when it is pure enough. The tree is the set of questions you asked.
 
+![A two-level decision tree shown as questions, and as straight cuts through the same ten bookings](../assets/images/03-models-optimization/ref-tree-cuts-light.svg#only-light)
+![A two-level decision tree shown as questions, and as straight cuts through the same ten bookings](../assets/images/03-models-optimization/ref-tree-cuts-dark.svg#only-dark)
+
+Here it is two levels deep. On the left are the questions. On the right is the same tree as lines cut through the bookings. Every question is one straight cut, and every leaf is a box. It is drawn with only two columns, days ahead and nights, so it fits on a flat picture. With `deposit_type` allowed, the left side would split on that instead, because the one cancellation there is the only non-refundable booking.
+
 To predict a new booking you answer its questions from the top and read the rate off whichever group you land in.
 
 ### What it is actually doing
@@ -149,6 +154,13 @@ No scaling anywhere. A tree asks *is this value above that one*, and the answer 
 
     An unlimited tree scores **worse than a tree of depth 3**. It grows until nearly every leaf holds one booking, gets those bookings exactly right, and has learned nothing transferable. The depth limit is not a refinement — it is the thing that makes a tree work at all.
 
+The same thing, on a picture you can see:
+
+![The same points fitted by trees of depth 2, depth 5 and no limit](../assets/images/03-models-optimization/ref-tree-overfit-light.svg#only-light)
+![The same points fitted by trees of depth 2, depth 5 and no limit](../assets/images/03-models-optimization/ref-tree-overfit-dark.svg#only-dark)
+
+Depth 2 can only draw a few big boxes, so it misses the curve. Depth 5 follows it. With no limit the tree keeps cutting until every stray point has a box of its own. It gets every row it has seen right and does no better than depth 2 on rows it has not.
+
 **It is unstable, and the score hides it.** Fit five depth-8 trees on five different samples of 20,000 bookings:
 
 | | |
@@ -195,6 +207,11 @@ But that only works if the trees actually differ. Fit the same algorithm on the 
 2. **Each split considers only a random handful of columns.** Not all of them — a subset, chosen fresh at every split.
 
 The second one is the part people forget, and it is the one that does most of the work. With bootstrapping alone, every tree still picks `deposit_type` as its first split, because it is the strongest column by a distance. The trees stay nearly identical and the average barely improves. Hiding columns at random forces different trees to find different structure.
+
+![Two jagged single trees, each fitted on its own sample, and the smooth average of three hundred](../assets/images/03-models-optimization/ref-forest-average-light.svg#only-light)
+![Two jagged single trees, each fitted on its own sample, and the smooth average of three hundred](../assets/images/03-models-optimization/ref-forest-average-dark.svg#only-dark)
+
+Each single tree draws a jagged boundary, and the jags fall in different places because each tree saw different rows. Averaged, the jags cancel, and what is left is the shape they all agreed on.
 
 ### What it is actually doing
 
@@ -276,21 +293,14 @@ Work it on five bookings. Here are their nightly rates:
 
 Average miss: €42.58.
 
-**Round 1.** Now fit a tiny tree to *the residuals*, not to the rates. One split, at three guests or more. On the left it predicts −35.48, on the right +53.22. Add **half** of that to the running prediction:
-
-| Guests | Prediction | Residual now |
-|--:|--:|--:|
-| 2 | €118.53 | −23.15 |
-| 2 | €118.53 | −11.53 |
-| 4 | €162.89 | +47.11 |
-| 3 | €162.89 | +6.11 |
-| 2 | €118.53 | −18.53 |
-
-Average miss: **€21.29**, down from €42.58.
+**Round 1.** Now fit a tiny tree to *the residuals*, not to the rates. One split, at three guests or more. On the left it predicts −35.48, on the right +53.22. Add **half** of that to the running prediction. The two-guest bookings drop to €118.53, the larger ones rise to €162.89, and the average miss falls to **€21.29**, down from €42.58.
 
 **Round 2.** Same again, on the new residuals. Average miss: **€13.52**.
 
 **Round 3.** Again. **€11.57**.
+
+![Four rounds of gradient boosting on five bookings, with the misses shrinking each round](../assets/images/03-models-optimization/ref-boosting-rounds-light.svg#only-light)
+![Four rounds of gradient boosting on five bookings, with the misses shrinking each round](../assets/images/03-models-optimization/ref-boosting-rounds-dark.svg#only-dark)
 
 Each tree is nearly useless on its own. Together, in sequence, each cleaning up after the last, they halve the error twice. That is gradient boosting.
 

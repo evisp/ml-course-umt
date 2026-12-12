@@ -50,17 +50,12 @@ Guess a rule. Say every booking starts at €50 and each guest adds €25. Work 
 
 Average miss: **€23.12**.
 
-Now guess again. Start lower, charge more per guest: €40 plus €30 a guest.
+Now guess again. Start lower, charge more per guest: €40 plus €30 a guest. Average miss: **€20.12**. Better.
 
-| Guests | Predicted | Actual | Off by |
-|--:|--:|--:|--:|
-| 2 | €100.00 | €95.38 | +4.62 |
-| 2 | €100.00 | €107.00 | −7.00 |
-| 4 | €160.00 | €210.00 | −50.00 |
-| 3 | €130.00 | €169.00 | −39.00 |
-| 2 | €100.00 | €100.00 | 0.00 |
+![Two guesses and the fitted line, with each booking's miss drawn as a stick](../assets/images/03-models-optimization/ref-linear-fit-light.svg#only-light)
+![Two guesses and the fitted line, with each booking's miss drawn as a stick](../assets/images/03-models-optimization/ref-linear-fit-dark.svg#only-dark)
 
-Average miss: **€20.12**. Better.
+Each stick is one booking's miss. A better guess makes the sticks shorter on average. The third panel is where a proper search ends up for these five bookings: an average miss of €5.88.
 
 You have just done three things with names:
 
@@ -185,17 +180,10 @@ A weighted sum of columns can come out as −400 or 1,300. A probability cannot.
 
 The squashing function takes any number and returns something between 0 and 1. Large positive numbers go to nearly 1, large negative numbers go to nearly 0, and zero goes to exactly 0.5:
 
-| Weighted sum | Comes out as |
-|--:|--:|
-| −4 | 0.02 |
-| −2 | 0.12 |
-| −1 | 0.27 |
-| 0 | 0.50 |
-| +1 | 0.73 |
-| +2 | 0.88 |
-| +4 | 0.98 |
+![A straight line runs past 0 and 1; the S-curve squashes the same weighted sum into range](../assets/images/03-models-optimization/ref-logistic-squash-light.svg#only-light)
+![A straight line runs past 0 and 1; the S-curve squashes the same weighted sum into range](../assets/images/03-models-optimization/ref-logistic-squash-dark.svg#only-dark)
 
-That is the whole difference. Same weighted sum, pushed through that table.
+That is the whole difference. Same weighted sum, pushed through that curve. A few values are worth knowing by heart: a sum of 0 gives 0.50, ±2 gives 0.12 or 0.88, and by ±4 you are already at 0.02 or 0.98.
 
 ### What it is actually doing
 
@@ -316,6 +304,9 @@ Two penalties, and the difference between them is the whole point.
 | **Ridge** | sum of squared coefficients | shrinks everything towards zero, keeps everything |
 | **Lasso** | sum of absolute coefficients | shrinks, and sets some to **exactly** zero |
 | **Elastic net** | a mix of both | shrinks, zeroes some, handles correlated groups better |
+
+![As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time](../assets/images/03-models-optimization/ref-regularisation-paths-light.svg#only-light)
+![As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time](../assets/images/03-models-optimization/ref-regularisation-paths-dark.svg#only-dark)
 
 Lasso's ability to zero a coefficient outright makes it a feature selector: fit it, look at what survived, and you have a shorter list of columns. Ridge never does this — it will give a useless column a tiny coefficient rather than no coefficient.
 
