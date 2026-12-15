@@ -24,3 +24,4 @@ Thumbs.db
 !docs/assets/**/*.csv
 
 docs/assets/images/lecture/**/*.png
+week-05/solution.ipynb
