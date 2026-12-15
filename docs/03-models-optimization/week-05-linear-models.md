@@ -3,8 +3,49 @@
 !!! abstract "At a glance"
     **Block:** 2 · Models & Optimization
     **Running example:** hotel bookings. *What will this booking pay per night?* and *will it be cancelled?* New to the data? Start with [the dataset](dataset.md).
-    **Lab:** [`week-05/lab.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/week-05/lab.ipynb) in the labs repository
     **Before class:** sections 1, 3 and 5, about fifteen minutes
+
+## The notebooks
+
+Start with the visual tour, then open your group's lab. All four are in the [labs repository](https://github.com/evisp/ml-course-labs). Before the first one, run `python data/download.py --hotels` once from its root.
+
+<div class="grid cards" markdown>
+
+-   :material-chart-bar:{ .lg .middle } **Visual tour** · everyone, first
+
+    ---
+
+    The hotel bookings in seventeen figures, each with what it shows and what it means for the models.
+
+    [:octicons-arrow-right-24: `block-2-data/visual-tour.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-data/visual-tour.ipynb)
+
+-   :material-database-check-outline:{ .lg .middle } **Data notebook** · everyone
+
+    ---
+
+    How the data was cleaned and split, and the two columns that leak the answer.
+
+    [:octicons-arrow-right-24: `block-2-data/notebook.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-data/notebook.ipynb)
+
+-   :material-currency-eur:{ .lg .middle } **Group A** · the nightly rate
+
+    ---
+
+    What will this booking pay per night? Linear regression, a decision tree and a random forest on one feature set.
+
+    [:octicons-arrow-right-24: `block-2-models/rate-lab.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-models/rate-lab.ipynb)
+
+-   :material-calendar-remove-outline:{ .lg .middle } **Group B** · cancellation
+
+    ---
+
+    Will this booking be cancelled? Logistic regression, a decision tree and a random forest on one feature set.
+
+    [:octicons-arrow-right-24: `block-2-models/cancel-lab.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-models/cancel-lab.ipynb)
+
+</div>
+
+**Solutions** are published after the session. **Extra practice:** [`week-05/lab.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/week-05/lab.ipynb) is the linear-only lab behind every number on this page.
 
 ## Why this matters
 

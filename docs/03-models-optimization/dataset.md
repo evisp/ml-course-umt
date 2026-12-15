@@ -3,7 +3,7 @@
 !!! abstract "At a glance"
     **Block:** 2 · Models & Optimization
     **Running example:** two Portuguese hotels, 119,390 bookings, arrivals July 2015 to August 2017
-    **Notebook:** [`block-2-data/notebook.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-data/notebook.ipynb) in the labs repository
+    **Notebooks:** [`block-2-data/visual-tour.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-data/visual-tour.ipynb), the data in seventeen figures, and [`block-2-data/notebook.ipynb`](https://github.com/evisp/ml-course-labs/blob/main/block-2-data/notebook.ipynb), the cleaning and the splits, both in the labs repository
     **Data:** `python data/download.py --hotels`
     **Before class:** sections 1 to 3, about ten minutes
 
