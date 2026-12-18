@@ -155,7 +155,9 @@ nav:
 
   - Exam:
     - 07-exam/index.md
-    - "Block 1 practice": 07-exam/block-1.md
+    - "Block 1 cases": 07-exam/block-1.md
+    - "Block 2 cases": 07-exam/block-2.md
+    - "Formula sheet": 07-exam/formulas.md
 
   - Reference:
     - 06-reference/index.md

@@ -56,15 +56,15 @@ Each criterion is split into bands on the [rubrics page](../05-projects/rubrics.
 
 ## The final exam { .section-label }
 
-Forty points, individual, closed book except for one page of notes you write yourself.
+Forty points, individual, closed book except for one page of notes you write yourself. Five cases, eight points each. Every case gives you a situation, such as a confusion matrix, a table of scores or a few lines of code, and asks three things about it.
 
-| Part | Points | What it asks |
+| Step | Points per case | What it asks |
 |---|:--:|---|
-| **A · Concepts** | 15 | Short answers about why, not what. *"Your CV score is 0.91 and your test score is 0.62. Give three plausible causes."* |
-| **B · Code reading** | 15 | You are given a pipeline. Find what is wrong with it and explain the consequence. |
-| **C · Judgement** | 10 | A scenario. Choose a metric, a split, and a baseline, and defend all three. |
+| **a · Recall** | 2 | Say what the idea in the situation is, in plain words. |
+| **b · Analyse** | 3 | Calculate or read something from what you are given, and say what it shows. |
+| **c · Transfer** | 3 | Decide what to do, usually after something in the situation changes. |
 
-Nothing on the exam asks you to recall a formula. It tests whether you can diagnose, choose, and justify, which is what the projects spend fourteen weeks training.
+Across the paper that is 10 points for recall, 15 for analysis and 15 for transfer. You never need to remember a formula: the ones you need are printed on the paper. The [exam page](../07-exam/index.md) has an example and the practice cases for each block.
 
 !!! success "How to prepare"
     Reread your own project logs. Most exam questions resemble something that went wrong in one of your three projects.
