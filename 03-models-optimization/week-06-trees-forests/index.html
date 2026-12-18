@@ -12,20 +12,24 @@
         <meta name="author" content="Evis Plaku">
       
       
-        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-06-optimization/">
+        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-06-trees-forests/">
       
       
+        <link rel="prev" href="../week-05-linear-models/">
+      
+      
+        <link rel="next" href="../week-07-boost/">
       
       
         
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Week 06 — Optimization - Machine Learning — UMT</title>
+        <title>Trees, forests & the gap - Machine Learning — UMT</title>
       
     
     
@@ -53,7 +57,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -78,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#week-06-optimization" class="md-skip">
+        <a href="#week-06-trees-forests-the-gap" class="md-skip">
           Skip to content
         </a>
       
@@ -114,7 +118,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Week 06 — Optimization
+              Trees, forests & the gap
             
           </span>
         </div>
@@ -309,10 +313,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../" class="md-tabs__link">
           
   
@@ -379,7 +385,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../07-exam/index.md" class="md-tabs__link">
+        <a href="../../07-exam/" class="md-tabs__link">
           
   
   
@@ -1079,6 +1085,8 @@
       
   
   
+    
+  
   
   
     
@@ -1094,22 +1102,23 @@
       
         
       
+    
+    
+    
+      
+        
+        
+      
+      
         
       
     
     
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -1131,13 +1140,13 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1182,6 +1191,433 @@
                 
   
   
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weeks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weeks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-05-linear-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, forests & the gap
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, forests & the gap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-this-matters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-outcomes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning outcomes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-a-tree-is-a-set-of-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. A tree is a set of questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-gap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. The gap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-two-ways-to-close-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Two ways to close it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-more-data-closes-it-too" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. More data closes it too
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-which-column-did-it-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Which column did it use?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#in-the-lab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In the lab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-07-boost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Boost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-08-choose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How models work
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    How models work
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
@@ -1192,7 +1628,7 @@
   <span class="md-ellipsis">
     
   
-    How linear models work
+    Linear models
   
 
     
@@ -1220,7 +1656,7 @@
   <span class="md-ellipsis">
     
   
-    How tree-based models work
+    Tree-based models
   
 
     
@@ -1234,29 +1670,9 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../week-05-linear-models/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Linear models
-  
-
-    
-  </span>
-  
-  
-
-      </a>
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1727,6 +2143,8 @@
     
       
         
+          
+        
       
         
       
@@ -1746,8 +2164,9 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../07-exam/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1761,8 +2180,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -1776,32 +2201,6 @@
           <ul class="md-nav__list" data-md-scrollfix>
             
               
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../07-exam/index.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    None
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -1810,7 +2209,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../07-exam/block-1.md" class="md-nav__link">
+      <a href="../../07-exam/block-1/" class="md-nav__link">
         
   
   
@@ -2089,10 +2488,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#why-this-matters" class="md-nav__link">
     <span class="md-ellipsis">
       
         Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
       
     </span>
   </a>
@@ -2111,10 +2532,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#core-concepts" class="md-nav__link">
+  <a href="#1-a-tree-is-a-set-of-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Core concepts
+        1. A tree is a set of questions
       
     </span>
   </a>
@@ -2122,10 +2543,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#worked-example" class="md-nav__link">
+  <a href="#2-the-gap" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Worked example
+        2. The gap
       
     </span>
   </a>
@@ -2133,10 +2554,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab" class="md-nav__link">
+  <a href="#3-two-ways-to-close-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab
+        3. Two ways to close it
       
     </span>
   </a>
@@ -2144,10 +2565,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#common-mistakes" class="md-nav__link">
+  <a href="#4-more-data-closes-it-too" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Common mistakes
+        4. More data closes it too
       
     </span>
   </a>
@@ -2155,10 +2576,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#quick-reference" class="md-nav__link">
+  <a href="#5-which-column-did-it-use" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Quick reference
+        5. Which column did it use?
       
     </span>
   </a>
@@ -2166,10 +2587,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-next-steps" class="md-nav__link">
+  <a href="#in-the-lab" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Summary &amp; next steps
+        In the lab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
       
     </span>
   </a>
@@ -2205,6 +2637,64 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models & Optimization
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../week-05-linear-models/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Weeks
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -2212,7 +2702,7 @@
 
 
   
-    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-06-optimization.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-06-trees-forests.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -2220,59 +2710,130 @@
   
 
 
-<h1 id="week-06-optimization">Week 06 — Optimization<a class="headerlink" href="#week-06-optimization" title="Permanent link">&para;</a></h1>
+<h1 id="week-06-trees-forests-the-gap">Week 06 · Trees, forests &amp; the gap<a class="headerlink" href="#week-06-trees-forests-the-gap" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">At a glance</p>
-<p><strong>Block:</strong> $B2
-<strong>Estimated reading time:</strong> <em>TBD</em>
-<strong>Feeds into:</strong> $P2
-<strong>Prerequisites:</strong> <em>TBD</em></p>
+<p><strong>Block:</strong> 2 · Models &amp; Optimization
+<strong>The promise checked:</strong> <em>"I did not just memorise."</em>
+<strong>Before class:</strong> <a href="../tree-models/">How tree-based models work</a>, sections 1 and 2, about twenty minutes
+<strong>In class:</strong> sections 5 to 8 of your group's lab, the same notebook as last week</p>
 </div>
+<h2 id="the-notebooks">The notebooks<a class="headerlink" href="#the-notebooks" title="Permanent link">&para;</a></h2>
+<p>Same labs as Week 05: carry on from section 5. If you skipped the visual tour, its figures 9, 10 and 13 are the ones this week leans on.</p>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 18.5c-2.5 0-4.68-1.42-5.76-3.5H15l1-2H8.58c-.05-.33-.08-.66-.08-1s.03-.67.08-1H15l1-2H9.24A6.49 6.49 0 0 1 15 5.5c1.61 0 3.09.59 4.23 1.57L21 5.3A8.96 8.96 0 0 0 15 3c-3.92 0-7.24 2.5-8.5 6H3l-1 2h4.06c-.06.33-.06.66-.06 1s0 .67.06 1H3l-1 2h4.5c1.26 3.5 4.58 6 8.5 6 2.31 0 4.41-.87 6-2.3l-1.78-1.77c-1.13.98-2.6 1.57-4.22 1.57"/></svg></span> <strong>Group A</strong> · the nightly rate</p>
+<hr />
+<p>Sections 5 to 8: the depth sweep, the forest, which columns it uses, and where it misses.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/rate-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/rate-lab.ipynb</code></a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.11 0 2-.89 2-2V5a2 2 0 0 0-2-2m0 16H5V9h14zM5 7V5h14v2zm3.23 9.41 1.06 1.06 2.44-2.44 2.44 2.44 1.06-1.06-2.44-2.44 2.44-2.44-1.06-1.06-2.44 2.44-2.44-2.44-1.06 1.06 2.44 2.44z"/></svg></span> <strong>Group B</strong> · cancellation</p>
+<hr />
+<p>Sections 5 to 8: the depth sweep, the forest, which columns it uses, and where it is weak.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/cancel-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/cancel-lab.ipynb</code></a></p>
+</li>
+</ul>
+</div>
+<p>Also there: the <a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-data/visual-tour.ipynb">visual tour</a> and the <a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-data/notebook.ipynb">data notebook</a>.</p>
 <h2 id="why-this-matters">Why this matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<blockquote>
+<p>A model that is perfect on the rows it has seen has told you nothing yet.</p>
+</blockquote>
+<p>Last week's linear model could be read line by line, but it could not bend. One number for "August" had to serve both hotels, and the only way round that was to build <code>hotel_month</code> by hand.</p>
+<p>A tree bends without being told. It asks a question, splits the bookings in two, and keeps going. The trouble is that it does not know when to stop. Left alone, it keeps splitting until every booking sits in a group of its own, gets every one of them right, and has learned nothing it can use on the next booking.</p>
+<p>This week is about measuring that, the <strong>gap</strong> between how a model does on the rows it was fitted on and how it does on rows it has not seen, and about the two ways of closing it: <strong>limit</strong> the model, or <strong>average</strong> many of them.</p>
+<h2 id="this-week-at-a-glance">This week at a glance<a class="headerlink" href="#this-week-at-a-glance" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart LR
+    A["&lt;b&gt;One tree&lt;/b&gt;&lt;br/&gt;questions, split by split · §1"] --&gt; B["&lt;b&gt;Too deep&lt;/b&gt;&lt;br/&gt;perfect on train · §2"]
+    B --&gt; C["&lt;b&gt;The gap&lt;/b&gt;&lt;br/&gt;train against validation · §2"]
+    C --&gt; D["&lt;b&gt;Limit it&lt;/b&gt;&lt;br/&gt;depth for trees,&lt;br/&gt;ridge and lasso for lines · §3"]
+    C --&gt; E["&lt;b&gt;Average it&lt;/b&gt;&lt;br/&gt;a random forest · §3"]
+    D --&gt; F["&lt;b&gt;Read it honestly&lt;/b&gt;&lt;br/&gt;which columns, and how sure · §5"]
+    E --&gt; F</code></pre>
 <h2 id="learning-outcomes">Learning outcomes<a class="headerlink" href="#learning-outcomes" title="Permanent link">&para;</a></h2>
 <p>By the end of this week you can:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
+<ul>
+<li>explain a decision tree as a set of questions, and as straight cuts through the data</li>
+<li>read a train-against-validation curve and point at where a model starts memorising</li>
+<li>close the gap two ways, by limiting a model and by averaging many, and say which a random forest does</li>
+<li>explain why hiding columns from each tree makes a forest better</li>
+<li>tell built-in importance from permutation importance, and say which one to report</li>
 </ul>
-<h2 id="core-concepts">Core concepts<a class="headerlink" href="#core-concepts" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="worked-example">Worked example<a class="headerlink" href="#worked-example" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="lab">Lab<a class="headerlink" href="#lab" title="Permanent link">&para;</a></h2>
-<div class="admonition example">
-<p class="admonition-title">Lab task</p>
-<p>Applies directly to <strong>$P2</strong>.</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="common-mistakes">Common mistakes<a class="headerlink" href="#common-mistakes" title="Permanent link">&para;</a></h2>
-<div class="admonition warning">
-<p class="admonition-title">Watch out</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="quick-reference">Quick reference<a class="headerlink" href="#quick-reference" title="Permanent link">&para;</a></h2>
+<h2 class="section-label" id="1-a-tree-is-a-set-of-questions">1. A tree is a set of questions<a class="headerlink" href="#1-a-tree-is-a-set-of-questions" title="Permanent link">&para;</a></h2>
+<p>Every split is one question about one column: <em>was it booked more than 100 days ahead?</em> Each answer sends the booking left or right, and the next question depends on which way it went. The same tree can be drawn as a diagram of questions or as straight cuts through the data, and the two pictures say the same thing.</p>
+<p><img alt="A two-level decision tree shown as questions, and as straight cuts through ten bookings" src="../../assets/images/03-models-optimization/ref-tree-cuts-light.svg#only-light" />
+<img alt="A two-level decision tree shown as questions, and as straight cuts through ten bookings" src="../../assets/images/03-models-optimization/ref-tree-cuts-dark.svg#only-dark" /></p>
+<p>How the tree picks each question, worked by hand on ten bookings, is in <a href="../tree-models/#1-decision-tree">How tree-based models work § 1</a>. In the lab, section 5 prints a depth-3 tree from your own data, and <code>codes()</code> turns its category codes back into words.</p>
+<h2 class="section-label" id="2-the-gap">2. The gap<a class="headerlink" href="#2-the-gap" title="Permanent link">&para;</a></h2>
+<p>Fit the same tree at depth 2, 4, 6 and so on, up to no limit, and keep two scores for each: one on the rows it was fitted on, one on validation. The first keeps improving the deeper you go. The second improves, levels off, then gets worse. The distance between the two lines is the gap, and the point where validation turns is where the tree stops learning prices or cancellations and starts learning individual bookings.</p>
+<p><img alt="The same points fitted by trees of depth 2, depth 5 and no limit" src="../../assets/images/03-models-optimization/ref-tree-overfit-light.svg#only-light" />
+<img alt="The same points fitted by trees of depth 2, depth 5 and no limit" src="../../assets/images/03-models-optimization/ref-tree-overfit-dark.svg#only-dark" /></p>
+<p><strong>In the lab, section 5:</strong> find the depth where your validation score is best, and compare the unlimited tree with it. Then compare the unlimited tree with the depth-2 tree. You may be surprised which one does better on validation.</p>
+<h2 class="section-label" id="3-two-ways-to-close-it">3. Two ways to close it<a class="headerlink" href="#3-two-ways-to-close-it" title="Permanent link">&para;</a></h2>
+<p><strong>Limit the model.</strong> For a tree, that means a maximum depth or a minimum number of bookings in each leaf. For a linear model, it means a penalty that pulls the coefficients towards zero: ridge shrinks them all, lasso sets some to exactly zero. Both trade a little accuracy on training rows for a model that holds up on new ones.</p>
+<p><img alt="As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time" src="../../assets/images/03-models-optimization/ref-regularisation-paths-light.svg#only-light" />
+<img alt="As the penalty grows, ridge shrinks every coefficient towards zero while lasso sets them to zero one at a time" src="../../assets/images/03-models-optimization/ref-regularisation-paths-dark.svg#only-dark" /></p>
+<p><strong>Average many models.</strong> A random forest grows hundreds of deep trees, each on its own random sample of the bookings, and averages them. Each tree is jagged in its own place, and the jags cancel. Averaging only works if the trees disagree, so at every split each tree is shown only some of the columns. That share is <code>max_features</code>.</p>
+<p><img alt="Two jagged single trees, each fitted on its own sample, and the smooth average of three hundred" src="../../assets/images/03-models-optimization/ref-forest-average-light.svg#only-light" />
+<img alt="Two jagged single trees, each fitted on its own sample, and the smooth average of three hundred" src="../../assets/images/03-models-optimization/ref-forest-average-dark.svg#only-dark" /></p>
+<p><strong>In the lab, section 6:</strong> three forests that differ only in <code>max_features</code>. Check whether showing each split every column (<code>1.0</code>) really does worse than hiding some.</p>
+<p>Ridge and lasso are not in the lab; <a href="../linear-models/#3-ridge-lasso-and-regularisation">How linear models work § 3</a> shows them on the hotel data, including the travel-agent codes they pull back hardest.</p>
+<h2 class="section-label" id="4-more-data-closes-it-too">4. More data closes it too<a class="headerlink" href="#4-more-data-closes-it-too" title="Permanent link">&para;</a></h2>
+<p>A model memorises more easily when there is less to learn from. You can see this without writing new code: set <code>SAMPLE = 20_000</code> in the first cell of your lab, run it again, and put the two scoreboards side by side.</p>
+<p>Look at the forest's lead over the linear model on the full data and on the sample. Which way does it move, and why would a flexible model gain more from extra rows than a straight line does?</p>
+<h2 class="section-label" id="5-which-column-did-it-use">5. Which column did it use?<a class="headerlink" href="#5-which-column-did-it-use" title="Permanent link">&para;</a></h2>
+<p>A forest reports <code>feature_importances_</code> for free, and it is the number most people quote. It counts how much each column helped <em>while fitting</em>, so it favours columns with many possible split points, and columns whose pattern held in training but has since faded.</p>
+<p>Permutation importance asks a fairer question: shuffle one column on validation, and how much worse does the model get? Report that one. The two methods, and where each misleads, are in <a href="../tree-models/#5-how-to-read-a-tree-model">How tree-based models work § 5</a>.</p>
+<p><strong>In the lab, section 6:</strong> find the column whose two ranks are furthest apart. The two groups get different answers, for different reasons, and both are worth hearing in class.</p>
+<h2 id="in-the-lab">In the lab<a class="headerlink" href="#in-the-lab" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Concept</th>
-<th>When to use</th>
-<th>Watch out for</th>
+<th>Section</th>
+<th>What to look for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>5 · A decision tree</td>
+<td>where validation turns while training keeps improving; one path through the depth-3 tree, read aloud</td>
+</tr>
+<tr>
+<td>6 · A random forest</td>
+<td>whether hiding columns helps; the column with the biggest gap between its two importance ranks</td>
+</tr>
+<tr>
+<td>7 · The scoreboard</td>
+<td>the gap column: which model memorises most, and whether that makes it the worst</td>
+</tr>
+<tr>
+<td>8 · Where it misses</td>
+<td>the group the best model serves worst, and whether that group is large or small</td>
+</tr>
+<tr>
+<td>10 · Stretch</td>
+<td>which model needed the features you were given, and which barely noticed</td>
 </tr>
 </tbody>
 </table>
-<h2 id="summary-next-steps">Summary &amp; next steps<a class="headerlink" href="#summary-next-steps" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li>A tree splits the data with one question at a time. Left alone, it keeps splitting until it has memorised the training rows.</li>
+<li>The <strong>gap</strong> between the training score and the validation score is how memorising shows up. Measure it; don't guess it.</li>
+<li>There are two ways to close the gap: <strong>limit</strong> the model (depth for trees, ridge or lasso for lines) or <strong>average</strong> many models (a forest). More data helps too.</li>
+<li>A forest works because its trees disagree, and hiding columns from each split is what makes them disagree.</li>
+<li>Report permutation importance on validation, not the built-in number.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../week-07-boost/">Week 07 · Boost</a>: trees that fix each other's mistakes, one after another.</p>
 <h2 id="resources">Resources<a class="headerlink" href="#resources" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<ul>
+<li><a href="../tree-models/">How tree-based models work</a>: sections 1, 2 and 5 for this week</li>
+<li><a href="../linear-models/#3-ridge-lasso-and-regularisation">How linear models work § 3</a>: ridge and lasso</li>
+<li><a href="https://scikit-learn.org/stable/modules/tree.html">scikit-learn: decision trees</a> and <a href="https://scikit-learn.org/stable/modules/ensemble.html#forest">random forests</a></li>
+<li><a href="https://scikit-learn.org/stable/modules/permutation_importance.html">Permutation importance</a></li>
+</ul>
 
 
 
@@ -2293,7 +2854,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 14, 2026 13:54:23 UTC">September 14, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 18, 2026 08:08:53 UTC">December 18, 2026</span>
   </span>
 
     
@@ -2326,6 +2887,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../week-05-linear-models/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Fit">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Fit
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../week-07-boost/" class="md-footer__link md-footer__link--next" aria-label="Next: Boost">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Boost
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">

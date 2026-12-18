@@ -12,20 +12,24 @@
         <meta name="author" content="Evis Plaku">
       
       
-        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-08-tree-models/">
+        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-08-choose/">
       
       
+        <link rel="prev" href="../week-07-boost/">
+      
+      
+        <link rel="next" href="../linear-models/">
       
       
         
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Week 08 — Tree-Based Models - Machine Learning — UMT</title>
+        <title>Choose - Machine Learning — UMT</title>
       
     
     
@@ -53,7 +57,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -78,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#week-08-tree-based-models" class="md-skip">
+        <a href="#week-08-choose" class="md-skip">
           Skip to content
         </a>
       
@@ -114,7 +118,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Week 08 — Tree-Based Models
+              Choose
             
           </span>
         </div>
@@ -309,10 +313,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../" class="md-tabs__link">
           
   
@@ -379,7 +385,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../07-exam/index.md" class="md-tabs__link">
+        <a href="../../07-exam/" class="md-tabs__link">
           
   
   
@@ -1079,6 +1085,8 @@
       
   
   
+    
+  
   
   
     
@@ -1094,22 +1102,23 @@
       
         
       
+    
+    
+    
+      
+        
+        
+      
+      
         
       
     
     
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -1131,13 +1140,13 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1182,6 +1191,433 @@
                 
   
   
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weeks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weeks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-05-linear-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-06-trees-forests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, forests & the gap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-07-boost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Boost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-this-matters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-outcomes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning outcomes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-more-than-one-opinion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. More than one opinion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-choose-with-a-reason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Choose, with a reason
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-open-the-test-set-once" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Open the test set, once
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-is-the-confidence-honest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Is the confidence honest?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-the-model-card" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. The model card
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#in-the-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In the notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How models work
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    How models work
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
@@ -1192,7 +1628,7 @@
   <span class="md-ellipsis">
     
   
-    How linear models work
+    Linear models
   
 
     
@@ -1220,7 +1656,7 @@
   <span class="md-ellipsis">
     
   
-    How tree-based models work
+    Tree-based models
   
 
     
@@ -1234,29 +1670,9 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../week-05-linear-models/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Linear models
-  
-
-    
-  </span>
-  
-  
-
-      </a>
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1727,6 +2143,8 @@
     
       
         
+          
+        
       
         
       
@@ -1746,8 +2164,9 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../07-exam/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1761,8 +2180,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -1776,32 +2201,6 @@
           <ul class="md-nav__list" data-md-scrollfix>
             
               
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../07-exam/index.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    None
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -1810,7 +2209,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../07-exam/block-1.md" class="md-nav__link">
+      <a href="../../07-exam/block-1/" class="md-nav__link">
         
   
   
@@ -2089,10 +2488,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#why-this-matters" class="md-nav__link">
     <span class="md-ellipsis">
       
         Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
       
     </span>
   </a>
@@ -2111,10 +2532,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#core-concepts" class="md-nav__link">
+  <a href="#1-more-than-one-opinion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Core concepts
+        1. More than one opinion
       
     </span>
   </a>
@@ -2122,10 +2543,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#worked-example" class="md-nav__link">
+  <a href="#2-choose-with-a-reason" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Worked example
+        2. Choose, with a reason
       
     </span>
   </a>
@@ -2133,10 +2554,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab" class="md-nav__link">
+  <a href="#3-open-the-test-set-once" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab
+        3. Open the test set, once
       
     </span>
   </a>
@@ -2144,10 +2565,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#common-mistakes" class="md-nav__link">
+  <a href="#4-is-the-confidence-honest" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Common mistakes
+        4. Is the confidence honest?
       
     </span>
   </a>
@@ -2155,10 +2576,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#quick-reference" class="md-nav__link">
+  <a href="#5-the-model-card" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Quick reference
+        5. The model card
       
     </span>
   </a>
@@ -2166,10 +2587,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-next-steps" class="md-nav__link">
+  <a href="#in-the-notebook" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Summary &amp; next steps
+        In the notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
       
     </span>
   </a>
@@ -2205,6 +2637,64 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models & Optimization
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../week-05-linear-models/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Weeks
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -2212,7 +2702,7 @@
 
 
   
-    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-08-tree-models.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-08-choose.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -2220,59 +2710,149 @@
   
 
 
-<h1 id="week-08-tree-based-models">Week 08 — Tree-Based Models<a class="headerlink" href="#week-08-tree-based-models" title="Permanent link">&para;</a></h1>
+<h1 id="week-08-choose">Week 08 · Choose<a class="headerlink" href="#week-08-choose" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">At a glance</p>
-<p><strong>Block:</strong> $B2
-<strong>Estimated reading time:</strong> <em>TBD</em>
-<strong>Feeds into:</strong> $P2
-<strong>Prerequisites:</strong> <em>TBD</em></p>
+<p><strong>Block:</strong> 2 · Models &amp; Optimization
+<strong>The promise checked:</strong> <em>"My confidence is honest."</em>
+<strong>Before class:</strong> <a href="../../06-reference/metrics/">Choosing a metric</a>, and figures 3 and 12 of the <a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-data/visual-tour.ipynb">visual tour</a>, about fifteen minutes
+<strong>In class:</strong> your group's choose notebook
+<strong>After this week:</strong> Project 2 starts</p>
+</div>
+<h2 id="the-notebooks">The notebooks<a class="headerlink" href="#the-notebooks" title="Permanent link">&para;</a></h2>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 18.5c-2.5 0-4.68-1.42-5.76-3.5H15l1-2H8.58c-.05-.33-.08-.66-.08-1s.03-.67.08-1H15l1-2H9.24A6.49 6.49 0 0 1 15 5.5c1.61 0 3.09.59 4.23 1.57L21 5.3A8.96 8.96 0 0 0 15 3c-3.92 0-7.24 2.5-8.5 6H3l-1 2h4.06c-.06.33-.06.66-.06 1s0 .67.06 1H3l-1 2h4.5c1.26 3.5 4.58 6 8.5 6 2.31 0 4.41-.87 6-2.3l-1.78-1.77c-1.13.98-2.6 1.57-4.22 1.57"/></svg></span> <strong>Group A</strong> · the nightly rate</p>
+<hr />
+<p>Check whether your ranking holds, choose one model, open the test set, and write its card.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/rate-choose-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/rate-choose-lab.ipynb</code></a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.11 0 2-.89 2-2V5a2 2 0 0 0-2-2m0 16H5V9h14zM5 7V5h14v2zm3.23 9.41 1.06 1.06 2.44-2.44 2.44 2.44 1.06-1.06-2.44-2.44 2.44-2.44-1.06-1.06-2.44 2.44-2.44-2.44-1.06 1.06 2.44 2.44z"/></svg></span> <strong>Group B</strong> · cancellation</p>
+<hr />
+<p>Check whether your ranking holds, choose one model, open the test set, check its probabilities, and write its card.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/cancel-choose-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/cancel-choose-lab.ipynb</code></a></p>
+</li>
+</ul>
 </div>
 <h2 id="why-this-matters">Why this matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<blockquote>
+<p>Every number so far came from one validation period. Before you trust a ranking, ask whether it would survive another one.</p>
+</blockquote>
+<p>For three weeks you have compared models on the same three months of bookings. That made the comparisons fair, but it also means every decision rests on one period's opinion. A model that won by a small margin there may simply have been lucky with those three months.</p>
+<p>This week you check that, choose one model with a reason you could defend, and then do the one thing the block has saved for the end: <strong>look at the test set, once</strong>. Then you ask whether the model's confidence means what it says, and write down, in five lines, what it is for and where it should not be used.</p>
+<h2 id="this-week-at-a-glance">This week at a glance<a class="headerlink" href="#this-week-at-a-glance" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart LR
+    A["&lt;b&gt;More than one opinion&lt;/b&gt;&lt;br/&gt;several validation windows · §1"] --&gt; B["&lt;b&gt;Choose, with a reason&lt;/b&gt;&lt;br/&gt;score, stability, readability, cost · §2"]
+    B --&gt; C["&lt;b&gt;Open the test set&lt;/b&gt;&lt;br/&gt;once · §3"]
+    C --&gt; D["&lt;b&gt;Is the confidence honest?&lt;/b&gt;&lt;br/&gt;probabilities, and errors for whom · §4"]
+    D --&gt; E["&lt;b&gt;The model card&lt;/b&gt;&lt;br/&gt;five lines · §5"]</code></pre>
 <h2 id="learning-outcomes">Learning outcomes<a class="headerlink" href="#learning-outcomes" title="Permanent link">&para;</a></h2>
 <p>By the end of this week you can:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
+<ul>
+<li>validate on several consecutive periods instead of one, and say whether a ranking holds up</li>
+<li>choose a model with a stated reason that goes beyond the top score</li>
+<li>explain what the test set is for, and why it is looked at only once</li>
+<li>check whether predicted probabilities match how often things actually happen</li>
+<li>write a short model card that someone else could act on</li>
 </ul>
-<h2 id="core-concepts">Core concepts<a class="headerlink" href="#core-concepts" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="worked-example">Worked example<a class="headerlink" href="#worked-example" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="lab">Lab<a class="headerlink" href="#lab" title="Permanent link">&para;</a></h2>
-<div class="admonition example">
-<p class="admonition-title">Lab task</p>
-<p>Applies directly to <strong>$P2</strong>.</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="common-mistakes">Common mistakes<a class="headerlink" href="#common-mistakes" title="Permanent link">&para;</a></h2>
-<div class="admonition warning">
-<p class="admonition-title">Watch out</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="quick-reference">Quick reference<a class="headerlink" href="#quick-reference" title="Permanent link">&para;</a></h2>
+<h2 class="section-label" id="1-more-than-one-opinion">1. More than one opinion<a class="headerlink" href="#1-more-than-one-opinion" title="Permanent link">&para;</a></h2>
+<p>Instead of one validation period, use several, each one later than the last. Train on everything before a cut-off, validate on the months after it, move the cut-off forward, and repeat. This is cross-validation for data with time in it. It never lets a model learn from bookings made after the ones it is judged on.</p>
+<p>You get a score per window, not one score. Look at two things: how much each model's score moves from window to window, and whether the order of the models stays the same. A lead that holds in every window is real. A lead that flips is noise.</p>
+<h2 class="section-label" id="2-choose-with-a-reason">2. Choose, with a reason<a class="headerlink" href="#2-choose-with-a-reason" title="Permanent link">&para;</a></h2>
+<p>The highest average score is one reason. It is rarely the only one. Before you choose, put four things side by side:</p>
 <table>
 <thead>
 <tr>
-<th>Concept</th>
-<th>When to use</th>
-<th>Watch out for</th>
+<th></th>
+<th>Ask</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td><strong>Score</strong></td>
+<td>how much better than the floor, and than the next model?</td>
+</tr>
+<tr>
+<td><strong>Stability</strong></td>
+<td>does that lead hold across the windows in § 1?</td>
+</tr>
+<tr>
+<td><strong>Readability</strong></td>
+<td>could you explain one prediction to the person who will act on it?</td>
+</tr>
+<tr>
+<td><strong>Cost</strong></td>
+<td>how long does it take to fit, and to refit every month?</td>
 </tr>
 </tbody>
 </table>
-<h2 id="summary-next-steps">Summary &amp; next steps<a class="headerlink" href="#summary-next-steps" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<p>Then write your choice in one sentence that names the trade-off you accepted, for example: <em>the forest, because its lead held in every window and nobody needs to read its predictions one by one.</em></p>
+<h2 class="section-label" id="3-open-the-test-set-once">3. Open the test set, once<a class="headerlink" href="#3-open-the-test-set-once" title="Permanent link">&para;</a></h2>
+<p>The test set is the bookings made in 2017, untouched since Week 05. It exists to answer one question: <strong>does the model you chose still work on bookings it was never tuned for?</strong> It does that only once. If you look, change something and look again, test has become a second validation set and can no longer tell you anything new.</p>
+<p>Two things will be different there, and the visual tour shows why. Test bookings are made closer to arrival (figure 3), and fewer of them are cancelled (figure 12). So the raw score can move even if the model did nothing wrong. Compare against the floor <em>on test</em>, and, for cancellation, read lift as well as PR AUC.</p>
+<p>If the test score is clearly worse than validation, write that down. It is a finding, not a failure, and it is far better found now than by the hotel.</p>
+<h2 class="section-label" id="4-is-the-confidence-honest">4. Is the confidence honest?<a class="headerlink" href="#4-is-the-confidence-honest" title="Permanent link">&para;</a></h2>
+<p><strong>Group B.</strong> A model that says <em>0.8</em> should be right about 80% of the time it says so. Group the test bookings by predicted probability, then compare each group's average prediction with how often those bookings were actually cancelled. If the bookings scored around 0.8 were cancelled only 60% of the time, the model is overconfident, and anyone using its numbers as probabilities will be misled.</p>
+<p><strong>Group A.</strong> A rate model gives no probability, but the same question applies: is the error the same for everyone? Split the test errors by hotel, by segment and by price range. An average miss of a few euros can hide one group the model serves badly.</p>
+<h2 class="section-label" id="5-the-model-card">5. The model card<a class="headerlink" href="#5-the-model-card" title="Permanent link">&para;</a></h2>
+<p>Five lines, written for someone who did not build the model:</p>
+<ol>
+<li><strong>What it predicts</strong>, and at what moment.</li>
+<li><strong>What it learned from</strong>: which bookings, and which period.</li>
+<li><strong>How good it is on test</strong>, next to the floor.</li>
+<li><strong>Where it is weak</strong>: the group or situation it serves worst.</li>
+<li><strong>What not to use it for.</strong></li>
+</ol>
+<p>If you cannot fill one of the lines, that is the most useful thing the card tells you.</p>
+<h2 id="in-the-notebook">In the notebook<a class="headerlink" href="#in-the-notebook" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What to look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Several windows</td>
+<td>each model's score per window, and whether the ranking changes</td>
+</tr>
+<tr>
+<td>Choose</td>
+<td>your choice, and the trade-off it accepts, in one sentence</td>
+</tr>
+<tr>
+<td>Test, once</td>
+<td>the test score next to the test floor, and how it compares with validation</td>
+</tr>
+<tr>
+<td>Honest confidence</td>
+<td>Group B: predicted against actual, by probability band. Group A: errors by group</td>
+</tr>
+<tr>
+<td>Model card</td>
+<td>five lines, each one answered</td>
+</tr>
+</tbody>
+</table>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li>One validation period is one opinion. Validate on several later periods and check whether the ranking holds.</li>
+<li>Choose a model for a stated reason: score, stability, readability and cost, not the top number alone.</li>
+<li>The test set answers one question, once: does the chosen model work on data it was never tuned for?</li>
+<li>A probability should mean what it says. Check it. For a rate model, check who the errors fall on.</li>
+<li>A model card is five lines anyone can act on, and the line you cannot fill is the one that matters most.</li>
+</ul>
+<p><strong>Next:</strong> Block 2 is done. Project 2 starts at the end of this week; its brief will be published then.</p>
 <h2 id="resources">Resources<a class="headerlink" href="#resources" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<ul>
+<li><a href="../../06-reference/metrics/">Choosing a metric</a></li>
+<li><a href="https://scikit-learn.org/stable/modules/cross_validation.html#time-series-split">scikit-learn: cross-validation for time series</a></li>
+<li><a href="https://scikit-learn.org/stable/modules/calibration.html">scikit-learn: probability calibration</a></li>
+<li><a href="https://arxiv.org/abs/1810.03993">Model Cards for Model Reporting</a>, the paper that named the idea</li>
+</ul>
 
 
 
@@ -2293,7 +2873,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 14, 2026 13:54:23 UTC">September 14, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 18, 2026 08:08:53 UTC">December 18, 2026</span>
   </span>
 
     
@@ -2326,6 +2906,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../week-07-boost/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Boost">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Boost
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../linear-models/" class="md-footer__link md-footer__link--next" aria-label="Next: Linear models">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Linear models
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">

@@ -12,20 +12,24 @@
         <meta name="author" content="Evis Plaku">
       
       
-        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-09-model-selection/">
+        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/03-models-optimization/week-07-boost/">
       
       
+        <link rel="prev" href="../week-06-trees-forests/">
+      
+      
+        <link rel="next" href="../week-08-choose/">
       
       
         
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Week 09 — Model Selection & Calibration - Machine Learning — UMT</title>
+        <title>Boost - Machine Learning — UMT</title>
       
     
     
@@ -53,7 +57,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -78,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#week-09-model-selection-calibration" class="md-skip">
+        <a href="#week-07-boost" class="md-skip">
           Skip to content
         </a>
       
@@ -114,7 +118,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Week 09 — Model Selection &amp; Calibration
+              Boost
             
           </span>
         </div>
@@ -309,10 +313,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../" class="md-tabs__link">
           
   
@@ -379,7 +385,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../07-exam/index.md" class="md-tabs__link">
+        <a href="../../07-exam/" class="md-tabs__link">
           
   
   
@@ -1079,6 +1085,8 @@
       
   
   
+    
+  
   
   
     
@@ -1094,22 +1102,23 @@
       
         
       
+    
+    
+    
+      
+        
+        
+      
+      
         
       
     
     
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -1131,13 +1140,13 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1182,6 +1191,422 @@
                 
   
   
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weeks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weeks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-05-linear-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-06-trees-forests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, forests & the gap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Boost
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Boost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-this-matters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-outcomes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning outcomes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-fix-what-is-left" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Fix what is left
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-search-with-a-step-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. A search with a step size
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-two-libraries-one-contest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Two libraries, one contest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-did-boosting-buy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. What did boosting buy?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#in-the-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In the notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week-08-choose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How models work
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    How models work
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
@@ -1192,7 +1617,7 @@
   <span class="md-ellipsis">
     
   
-    How linear models work
+    Linear models
   
 
     
@@ -1220,7 +1645,7 @@
   <span class="md-ellipsis">
     
   
-    How tree-based models work
+    Tree-based models
   
 
     
@@ -1234,29 +1659,9 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../week-05-linear-models/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Linear models
-  
-
-    
-  </span>
-  
-  
-
-      </a>
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1727,6 +2132,8 @@
     
       
         
+          
+        
       
         
       
@@ -1746,8 +2153,9 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../07-exam/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1761,8 +2169,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -1776,32 +2190,6 @@
           <ul class="md-nav__list" data-md-scrollfix>
             
               
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../07-exam/index.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    None
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -1810,7 +2198,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../07-exam/block-1.md" class="md-nav__link">
+      <a href="../../07-exam/block-1/" class="md-nav__link">
         
   
   
@@ -2089,10 +2477,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-notebooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The notebooks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#why-this-matters" class="md-nav__link">
     <span class="md-ellipsis">
       
         Why this matters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#this-week-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This week at a glance
       
     </span>
   </a>
@@ -2111,10 +2521,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#core-concepts" class="md-nav__link">
+  <a href="#1-fix-what-is-left" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Core concepts
+        1. Fix what is left
       
     </span>
   </a>
@@ -2122,10 +2532,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#worked-example" class="md-nav__link">
+  <a href="#2-a-search-with-a-step-size" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Worked example
+        2. A search with a step size
       
     </span>
   </a>
@@ -2133,10 +2543,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab" class="md-nav__link">
+  <a href="#3-two-libraries-one-contest" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab
+        3. Two libraries, one contest
       
     </span>
   </a>
@@ -2144,10 +2554,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#common-mistakes" class="md-nav__link">
+  <a href="#4-what-did-boosting-buy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Common mistakes
+        4. What did boosting buy?
       
     </span>
   </a>
@@ -2155,10 +2565,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#quick-reference" class="md-nav__link">
+  <a href="#in-the-notebook" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Quick reference
+        In the notebook
       
     </span>
   </a>
@@ -2166,10 +2576,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-next-steps" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Summary &amp; next steps
+        Summary
       
     </span>
   </a>
@@ -2205,6 +2615,64 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Models & Optimization
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../week-05-linear-models/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Weeks
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -2212,7 +2680,7 @@
 
 
   
-    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-09-model-selection.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/03-models-optimization/week-07-boost.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -2220,59 +2688,139 @@
   
 
 
-<h1 id="week-09-model-selection-calibration">Week 09 — Model Selection &amp; Calibration<a class="headerlink" href="#week-09-model-selection-calibration" title="Permanent link">&para;</a></h1>
+<h1 id="week-07-boost">Week 07 · Boost<a class="headerlink" href="#week-07-boost" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">At a glance</p>
-<p><strong>Block:</strong> $B2
-<strong>Estimated reading time:</strong> <em>TBD</em>
-<strong>Feeds into:</strong> $P2
-<strong>Prerequisites:</strong> <em>TBD</em></p>
+<p><strong>Block:</strong> 2 · Models &amp; Optimization
+<strong>The promise checked:</strong> <em>"I will find it reliably."</em>
+<strong>Before class:</strong> <a href="../tree-models/#3-gradient-boosting">How tree-based models work § 3</a>, including <em>Other boosting libraries</em>, about twenty minutes
+<strong>In class:</strong> your group's boosting notebook</p>
+</div>
+<h2 id="the-notebooks">The notebooks<a class="headerlink" href="#the-notebooks" title="Permanent link">&para;</a></h2>
+<p>This week's notebooks use XGBoost, which does not come with scikit-learn. Install it once in your course environment:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>conda<span class="w"> </span>activate<span class="w"> </span>ml-course
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>conda<span class="w"> </span>install<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>xgboost
+</span></code></pre></div>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 18.5c-2.5 0-4.68-1.42-5.76-3.5H15l1-2H8.58c-.05-.33-.08-.66-.08-1s.03-.67.08-1H15l1-2H9.24A6.49 6.49 0 0 1 15 5.5c1.61 0 3.09.59 4.23 1.57L21 5.3A8.96 8.96 0 0 0 15 3c-3.92 0-7.24 2.5-8.5 6H3l-1 2h4.06c-.06.33-.06.66-.06 1s0 .67.06 1H3l-1 2h4.5c1.26 3.5 4.58 6 8.5 6 2.31 0 4.41-.87 6-2.3l-1.78-1.77c-1.13.98-2.6 1.57-4.22 1.57"/></svg></span> <strong>Group A</strong> · the nightly rate</p>
+<hr />
+<p>Your three models from last week, two boosting libraries, and one scoreboard for all five.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/rate-boost-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/rate-boost-lab.ipynb</code></a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h14c1.11 0 2-.89 2-2V5a2 2 0 0 0-2-2m0 16H5V9h14zM5 7V5h14v2zm3.23 9.41 1.06 1.06 2.44-2.44 2.44 2.44 1.06-1.06-2.44-2.44 2.44-2.44-1.06-1.06-2.44 2.44-2.44-2.44-1.06 1.06 2.44 2.44z"/></svg></span> <strong>Group B</strong> · cancellation</p>
+<hr />
+<p>Your three models from last week, two boosting libraries, and one scoreboard for all five.</p>
+<p><a href="https://github.com/evisp/ml-course-labs/blob/main/block-2-models/cancel-boost-lab.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> <code>block-2-models/cancel-boost-lab.ipynb</code></a></p>
+</li>
+</ul>
 </div>
 <h2 id="why-this-matters">Why this matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<blockquote>
+<p>A forest asks many trees the same question and averages the answers. Boosting asks one tree at a time to fix what the others got wrong.</p>
+</blockquote>
+<p>A random forest grows its trees independently and lets their mistakes cancel. Boosting does the opposite: each new tree is fitted to what the trees before it got wrong, and only part of its answer is kept. Hundreds of weak trees, each correcting the last, usually end up beating a forest.</p>
+<p>Boosting also brings back an idea from Week 05: <strong>fitting is a search</strong>. Every round takes a step towards a better model, and the size of the step is yours to choose. Too big and the search overshoots; too small and it runs out of rounds before it arrives. This week you watch both happen, then let the model find the right moment to stop.</p>
+<h2 id="this-week-at-a-glance">This week at a glance<a class="headerlink" href="#this-week-at-a-glance" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart LR
+    A["&lt;b&gt;Fix what is left&lt;/b&gt;&lt;br/&gt;each tree fits the errors · §1"] --&gt; B["&lt;b&gt;A search with a step size&lt;/b&gt;&lt;br/&gt;learning rate and rounds · §2"]
+    B --&gt; C["&lt;b&gt;Stop at the right time&lt;/b&gt;&lt;br/&gt;early stopping · §2"]
+    C --&gt; D["&lt;b&gt;Two libraries&lt;/b&gt;&lt;br/&gt;HistGradientBoosting, XGBoost · §3"]
+    D --&gt; E["&lt;b&gt;A fair contest&lt;/b&gt;&lt;br/&gt;the same tuning budget · §3"]
+    E --&gt; F["&lt;b&gt;Five models, one table&lt;/b&gt;&lt;br/&gt;score, time, readability · §4"]</code></pre>
 <h2 id="learning-outcomes">Learning outcomes<a class="headerlink" href="#learning-outcomes" title="Permanent link">&para;</a></h2>
 <p>By the end of this week you can:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <em>TBD</em></li>
+<ul>
+<li>explain boosting as small trees added in sequence, each fitted to what is left</li>
+<li>read a validation curve over boosting rounds, and say whether a learning rate is too high, too low or about right</li>
+<li>use early stopping, and say what it is protecting you from</li>
+<li>fit the same model with two boosting libraries, and compare them on equal terms</li>
+<li>put a boosted model on a scoreboard next to simpler models and say what the extra score costs</li>
 </ul>
-<h2 id="core-concepts">Core concepts<a class="headerlink" href="#core-concepts" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="worked-example">Worked example<a class="headerlink" href="#worked-example" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
-<h2 id="lab">Lab<a class="headerlink" href="#lab" title="Permanent link">&para;</a></h2>
-<div class="admonition example">
-<p class="admonition-title">Lab task</p>
-<p>Applies directly to <strong>$P2</strong>.</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="common-mistakes">Common mistakes<a class="headerlink" href="#common-mistakes" title="Permanent link">&para;</a></h2>
-<div class="admonition warning">
-<p class="admonition-title">Watch out</p>
-<p><em>TBD</em></p>
-</div>
-<h2 id="quick-reference">Quick reference<a class="headerlink" href="#quick-reference" title="Permanent link">&para;</a></h2>
+<h2 class="section-label" id="1-fix-what-is-left">1. Fix what is left<a class="headerlink" href="#1-fix-what-is-left" title="Permanent link">&para;</a></h2>
+<p>Start with the simplest guess: the average. Measure how far off it is for every booking. Fit a small tree to those misses, not to the original target, and add <strong>part</strong> of its answer to the guess. Measure the misses again, fit another small tree, add part of it, and repeat.</p>
+<p><img alt="Four rounds of gradient boosting on five bookings, with the misses shrinking each round" src="../../assets/images/03-models-optimization/ref-boosting-rounds-light.svg#only-light" />
+<img alt="Four rounds of gradient boosting on five bookings, with the misses shrinking each round" src="../../assets/images/03-models-optimization/ref-boosting-rounds-dark.svg#only-dark" /></p>
+<p>Each tree on its own is nearly useless. In sequence, they drive the misses down round after round. The worked example behind this picture is in <a href="../tree-models/#3-gradient-boosting">How tree-based models work § 3</a>.</p>
+<h2 class="section-label" id="2-a-search-with-a-step-size">2. A search with a step size<a class="headerlink" href="#2-a-search-with-a-step-size" title="Permanent link">&para;</a></h2>
+<p>"Part of its answer" is the <strong>learning rate</strong>. It is the step size of the search, and it trades against the number of rounds:</p>
+<ul>
+<li><strong>Too high</strong>, and each tree overcorrects. Validation improves fast for a few rounds, then gets worse as the model starts chasing noise.</li>
+<li><strong>Too low</strong>, and every step is tiny. Validation is still improving when you run out of rounds.</li>
+<li><strong>About right</strong>, and validation improves steadily, levels off, and stays level.</li>
+</ul>
+<p>Halving the learning rate roughly doubles the rounds you need, so the two are tuned together, never separately.</p>
+<p><strong>Early stopping</strong> watches the validation score as the rounds go by and stops when it has not improved for a while. It answers the question "how many rounds?" for you, as long as the validation rows it watches are ones you are allowed to look at. <code>HistGradientBoosting</code> takes a random slice of the training rows for this. XGBoost lets you pass in your own validation period, which keeps the split by booking date intact.</p>
+<p><strong>In the notebook:</strong> the same model at three learning rates, round by round. Name which curve is which before you read the labels.</p>
+<h2 class="section-label" id="3-two-libraries-one-contest">3. Two libraries, one contest<a class="headerlink" href="#3-two-libraries-one-contest" title="Permanent link">&para;</a></h2>
+<p><strong><code>HistGradientBoosting</code></strong> comes with scikit-learn. <strong>XGBoost</strong> is a separate library and the one you will meet most often in industry. The idea is the same in both; they differ in how each tree is grown and in the penalties built in to stop it overfitting. The differences, and which knob in one matches which in the other, are in <a href="../tree-models/#other-boosting-libraries">How tree-based models work § 3</a>.</p>
+<p>Comparing two libraries is only fair under three conditions:</p>
+<ol>
+<li><strong>The same features</strong>, the same split, the same validation period.</li>
+<li><strong>The same tuning budget.</strong> Each library gets the same number of settings to try. Otherwise the winner is just whichever one you spent longer on.</li>
+<li><strong>The same metric</strong>, decided before you look at the results.</li>
+</ol>
+<p><strong>In the notebook:</strong> each library gets the same small set of settings. Then you compare the best of each.</p>
+<h2 class="section-label" id="4-what-did-boosting-buy">4. What did boosting buy?<a class="headerlink" href="#4-what-did-boosting-buy" title="Permanent link">&para;</a></h2>
+<p>The notebook ends with all five models on one scoreboard: the linear model, the best tree and the forest from last week, and the best of each boosting library. It now has two new columns: <strong>how long each took to fit</strong>, and <strong>whether you can explain a single prediction to someone</strong>.</p>
+<p>A better score is not automatically a better model. The linear model from Week 05 can be read line by line, in euros or in odds. A boosted model with hundreds of trees cannot. Decide what the extra score is worth before you hand anyone the harder model.</p>
+<h2 id="in-the-notebook">In the notebook<a class="headerlink" href="#in-the-notebook" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Concept</th>
-<th>When to use</th>
-<th>Watch out for</th>
+<th>Section</th>
+<th>What to look for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>The scoreboard so far</td>
+<td>last week's three models, refitted, so everything is compared on equal terms</td>
+</tr>
+<tr>
+<td><code>HistGradientBoosting</code></td>
+<td>its score with the defaults, before you change anything</td>
+</tr>
+<tr>
+<td>The step size</td>
+<td>three learning rates, round by round; then early stopping on the same model</td>
+</tr>
+<tr>
+<td>XGBoost</td>
+<td>the same model in another library, with the same treatment</td>
+</tr>
+<tr>
+<td>A fair contest</td>
+<td>the best of each library, each given the same budget</td>
+</tr>
+<tr>
+<td>The full scoreboard</td>
+<td>score, fit time and readability, side by side</td>
+</tr>
+<tr>
+<td>Where the gain comes from</td>
+<td>which bookings boosting improves most over the linear model</td>
 </tr>
 </tbody>
 </table>
-<h2 id="summary-next-steps">Summary &amp; next steps<a class="headerlink" href="#summary-next-steps" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Boosting adds small trees one at a time. Each one is fitted to what the trees before it got wrong.</li>
+<li>The <strong>learning rate</strong> is the step size of the search. Too high overshoots, too low never arrives, and it trades against the number of rounds.</li>
+<li><strong>Early stopping</strong> chooses the number of rounds for you. Make sure it watches rows you are allowed to look at.</li>
+<li>Different libraries implement the same idea differently. Compare them only with the same features, the same budget and the same metric.</li>
+<li>Put the extra score next to what it costs in time and in readability before deciding it was worth it.</li>
+</ul>
+<p><strong>Next:</strong> <a href="../week-08-choose/">Week 08 · Choose</a>: one model, a reason for it, and the test set, opened once.</p>
 <h2 id="resources">Resources<a class="headerlink" href="#resources" title="Permanent link">&para;</a></h2>
-<p><em>TBD</em></p>
+<ul>
+<li><a href="../tree-models/#3-gradient-boosting">How tree-based models work § 3</a>, and its subsection on other boosting libraries</li>
+<li><a href="https://scikit-learn.org/stable/modules/ensemble.html#histogram-based-gradient-boosting">scikit-learn: HistGradientBoosting</a></li>
+<li><a href="https://xgboost.readthedocs.io/">XGBoost documentation</a></li>
+<li><a href="../week-05-linear-models/#2-fitting-is-a-search">Week 05 § 2 · Fitting is a search</a>: the same idea, on two numbers</li>
+</ul>
 
 
 
@@ -2293,7 +2841,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 14, 2026 13:54:23 UTC">September 14, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 18, 2026 08:08:53 UTC">December 18, 2026</span>
   </span>
 
     
@@ -2326,6 +2874,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../week-06-trees-forests/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Trees, forests &amp; the gap">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Trees, forests & the gap
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../week-08-choose/" class="md-footer__link md-footer__link--next" aria-label="Next: Choose">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Choose
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">
