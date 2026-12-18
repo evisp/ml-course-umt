@@ -1,7 +1,7 @@
 # Choosing a Metric
 
 !!! abstract "At a glance"
-    **You need this in:** Week 04 (evaluation), Week 09 (model selection), and every project, which asks you to state your metric and why
+    **You need this in:** Week 04 (evaluation), Week 08 (choosing a model), and every project, which asks you to state your metric and why
     **Estimated time:** 30 minutes
     **Read first:** sections 5 and 6 of [probability and statistics](probability-statistics.md), on precision, recall, and base rates
 

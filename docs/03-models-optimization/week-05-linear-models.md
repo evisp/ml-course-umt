@@ -55,7 +55,7 @@ For four weeks the model was a detail. Logistic regression appeared because some
 
 This week opens the box, and it turns out to contain very little: a shape with a few unknown numbers in it, and a rule that says how badly a given set of numbers fits the data. Fitting is the search for the numbers that make that rule happiest.
 
-That is worth doing slowly, because a linear model is the only model in this course whose insides you can read in plain language. By section 3 you will be able to say *this booking costs nine euros more because there is an extra adult in it* and point at the number that says so. Nothing in Weeks 6 to 9 lets you do that as cleanly, which is exactly why this week comes first.
+That is worth doing slowly, because a linear model is the only model in this course whose insides you can read in plain language. By section 3 you will be able to say *this booking costs nine euros more because there is an extra adult in it* and point at the number that says so. Nothing in Weeks 6 to 8 lets you do that as cleanly, which is exactly why this week comes first.
 
 ## This week at a glance
 
@@ -270,7 +270,7 @@ A model is a shape and a loss. Fitting searches the loss landscape for its lowes
 
 A linear coefficient is readable in the units of the answer — euros a night, or a multiplier on odds — which makes this the one week where you can see all the way through a model. But every coefficient carries *holding everything else still* with it, and when one coefficient has to describe two different worlds, it lands between them and is wrong about both.
 
-**Next week:** the formula goes away. When you cannot jump to the bottom of the bowl, you have to walk, and walking can fail in three visible ways.
+**Next week:** [Week 06 · Trees, forests & the gap](week-06-trees-forests.md). A model that can bend without being told, and what happens when it bends too far.
 
 ## Resources
 

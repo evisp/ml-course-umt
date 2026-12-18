@@ -1,6 +1,6 @@
 # Block 2 · Models & Optimization
 
-<p class="block-sub">Weeks 5 to 9 · Hotel bookings</p>
+<p class="block-sub">Weeks 5 to 8 · Hotel bookings</p>
 
 Block 1 built something you can trust: a question with a precise target, data split the way the model will be used, features that cannot leak, and an evaluation that reports where the model fails. Project 1 proved you can do all of it yourself, on data nobody had prepared for you. What neither did is take the model seriously. Logistic regression and a single tree were tools borrowed to make a point about method.
 
@@ -8,11 +8,10 @@ This block opens them up. What is a model actually doing when it fits? How does 
 
 <div class="roadmap-track">
   <div class="track-seg seg-1"><span class="track-weeks">Week 05</span><b>Fit</b><br>A shape, a loss, and coefficients you can read</div>
-  <div class="track-seg seg-2"><span class="track-weeks">Week 06</span><b>Optimize</b><br>Gradient descent, learning rates, scaling</div>
-  <div class="track-seg seg-3"><span class="track-weeks">Week 07</span><b>Generalize</b><br>Bias, variance, regularization</div>
-  <div class="track-seg seg-4"><span class="track-weeks">Week 08</span><b>Ensemble</b><br>Trees, forests, boosting</div>
-  <div class="track-seg seg-4"><span class="track-weeks">Week 09</span><b>Choose</b><br>Selection, calibration, imbalance</div>
-  <div class="track-seg seg-project"><span class="track-weeks">Weeks 5 to 9</span><b>Project 2</b><br>A defensible model comparison</div>
+  <div class="track-seg seg-2"><span class="track-weeks">Week 06</span><b>Trees, forests & the gap</b><br>Memorising, and the two ways to stop it</div>
+  <div class="track-seg seg-3"><span class="track-weeks">Week 07</span><b>Boost</b><br>Trees that fix each other, and the step size of a search</div>
+  <div class="track-seg seg-4"><span class="track-weeks">Week 08</span><b>Choose</b><br>A ranking that holds, test once, honest confidence</div>
+  <div class="track-seg seg-project"><span class="track-weeks">End of Week 8</span><b>Project 2</b><br>Brief to follow</div>
 </div>
 
 ## Four promises a model makes { .section-label }
@@ -29,29 +28,29 @@ Block 1 was organised around four ways a score can lie. This block is organised 
 
     **Checked in Week 05**
 
--   :material-stairs-down:{ .lg .middle } **"I will find it reliably"**
-
-    ---
-
-    Fitting is a search, and searches fail. Too large a step and it diverges; too small and it never arrives; badly scaled inputs and it crawls. All three are visible, and all three are fixable.
-
-    **Checked in Week 06**
-
 -   :material-mirror:{ .lg .middle } **"I did not just memorise"**
 
     ---
 
-    Any model complex enough can reproduce its training data perfectly and be useless. The gap between what it knows and what it has learned is measurable, and regularization is how you close it.
+    Any model complex enough can reproduce its training data perfectly and be useless. The gap between the two scores is measurable, and there are two ways to close it: limit the model, or average many.
 
-    **Checked in Weeks 07 and 08**
+    **Checked in Week 06**
+
+-   :material-stairs-down:{ .lg .middle } **"I will find it reliably"**
+
+    ---
+
+    Fitting is a search, and searches fail. Boosting makes the step size yours to choose: too large and it overshoots, too small and it never arrives. Both are visible on one curve, and both are fixable.
+
+    **Checked in Week 07**
 
 -   :material-scale-balance:{ .lg .middle } **"My confidence is honest"**
 
     ---
 
-    A score of 0.8 should mean something. Choosing between models, tuning them without fooling yourself, and making probabilities mean what they say are the last steps before anyone can rely on the output.
+    A score of 0.8 should mean something. Checking that a ranking holds beyond one period, choosing for a stated reason, and making probabilities mean what they say are the last steps before anyone can rely on the output.
 
-    **Checked in Week 09**
+    **Checked in Week 08**
 
 </div>
 
@@ -84,7 +83,7 @@ They are not two halves of one lesson. They disagree, and the disagreement is th
 - **Cancellation** has the dramatic failures. Two leaked columns, one of which gives three perfect scores, and a base rate that moves between periods so a raw score cannot be compared across them.
 - **The nightly rate** has the clearest model gap. A straight line reaches R² 0.42; boosting reaches 0.74 without being told anything new.
 
-Neither group sees the whole picture alone, so Week 8 puts you back together and you compare findings.
+Neither group sees the whole picture alone, so Weeks 7 and 8 put you back together and you compare findings.
 
 !!! note "Why not everybody does both"
     Because doing one properly is worth more than doing two approximately, and because having someone in the room who got a different answer is the cheapest way to learn that the answer depends on the question.
@@ -99,7 +98,7 @@ Both tracks start from a model you can read end to end, fitted in Week 5. Everyt
 | **B · cancellation** | lift 1.00 | **lift 1.99**, PR AUC 0.795 | a higher lift, on the same period |
 
 !!! note "What counts as progress"
-    Not a better number on its own. A better number **on the same validation period**, with an interval that clears the old one, from a model whose extra complexity you can justify. Week 9 makes that standard precise.
+    Not a better number on its own. A better number **on the same validation period**, with an interval that clears the old one, from a model whose extra complexity you can justify. Week 8 makes that standard precise.
 
 ## Week by week { .section-label }
 
@@ -108,7 +107,7 @@ Both tracks start from a model you can read end to end, fitted in Week 5. Everyt
 <div class="block-head">
   <span class="block-num">2</span>
   <span class="block-label">Models & Optimization</span>
-  <span class="block-weeks">Weeks 5 to 9</span>
+  <span class="block-weeks">Weeks 5 to 8</span>
 </div>
 
 <p class="block-sub">From "it fits" to "I can defend why this model and not that one".</p>
@@ -120,26 +119,21 @@ Both tracks start from a model you can read end to end, fitted in Week 5. Everyt
 
 <div class="week-row">
   <div class="week-num">06</div>
-  <div class="week-body"><b>Optimization.</b> Gradient descent written out once, by hand, then left to the library. Learning rates that diverge, stall, or work. Why scaling changes everything, measured rather than asserted.</div>
+  <div class="week-body"><b>Trees, forests & the gap.</b> Why a deeper tree stops helping, and how far the training and validation scores drift apart. Two ways to close the gap: limit the model, or average hundreds of trees that disagree. Which columns a forest really uses, measured honestly.</div>
 </div>
 
 <div class="week-row">
   <div class="week-num">07</div>
-  <div class="week-body"><b>Generalize.</b> Why a deeper tree stops helping. Learning curves that say whether more data would help. Ridge and lasso across hundreds of one-hot columns — and the discovery that a penalty buys you almost nothing once you already have the data.</div>
+  <div class="week-body"><b>Boost.</b> Trees that fix each other's mistakes, one at a time. The learning rate as the step size of a search, with too big, too small and early stopping on one curve. <code>HistGradientBoosting</code> against XGBoost on an equal budget, and what the extra score costs.</div>
 </div>
 
 <div class="week-row">
   <div class="week-num">08</div>
-  <div class="week-body"><b>Ensemble.</b> One tree, many trees, and trees that correct each other. Where boosting wins, by how much, and the week the two tracks compare notes.</div>
-</div>
-
-<div class="week-row">
-  <div class="week-num">09</div>
-  <div class="week-body"><b>Choose.</b> Cross-validation done properly on data with time in it. An equal tuning budget for every candidate. Turning scores into probabilities you can quote, and handling a rare class without lying about it.</div>
+  <div class="week-body"><b>Choose.</b> Validation on several later periods, to see whether a ranking holds. One model, chosen for a reason. The test set, opened once. Probabilities checked against what happened, and a five-line model card.</div>
 </div>
 
 <div class="block-project" markdown>
-**Project 2 · A defensible model comparison.** Opens in Week 5, due at the end of Week 9. Several model families, an equal tuning budget, and an explicit claim about which differences are real.
+**Project 2.** Starts at the end of Week 8. The brief will be published then.
 </div>
 
 </div>
@@ -147,11 +141,10 @@ Both tracks start from a model you can read end to end, fitted in Week 5. Everyt
 ## What you build { .section-label }
 
 <div class="outcomes">
-  <div class="outcome"><b>A gradient descent you wrote yourself</b>, once, so the library's version is never mysterious again.</div>
-  <div class="outcome"><b>A regularized model across hundreds of columns</b>, with the coefficients it keeps, the ones it zeroes, and an honest account of whether it helped.</div>
-  <div class="outcome"><b>A boosted model, and an honest account</b> of what it bought you compared with the readable model from Week 5.</div>
-  <div class="outcome"><b>A tuning protocol</b> that spends the same budget on every candidate, so the comparison means something.</div>
-  <div class="outcome"><b>A calibrated classifier</b> whose probabilities can be quoted to someone who will act on them.</div>
+  <div class="outcome"><b>A linear model you can read line by line</b>, in euros or in odds, and the floor it has to beat.</div>
+  <div class="outcome"><b>A depth sweep and a random forest</b>, with the gap between training and validation measured rather than guessed.</div>
+  <div class="outcome"><b>A boosted model in two libraries</b>, each given the same tuning budget, and an honest account of what it bought over the readable model.</div>
+  <div class="outcome"><b>One model, chosen for a stated reason</b>, checked on several periods, tested once, and described in a five-line model card.</div>
 </div>
 
 ## Before you start { .section-label }

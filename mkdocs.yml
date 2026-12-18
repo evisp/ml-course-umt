@@ -128,9 +128,14 @@ nav:
   - "Models & Optimization":
     - Overview: 03-models-optimization/index.md
     - "The dataset": 03-models-optimization/dataset.md
-    - "How linear models work": 03-models-optimization/linear-models.md
-    - "How tree-based models work": 03-models-optimization/tree-models.md   # ← add
-    - "Linear models": 03-models-optimization/week-05-linear-models.md
+    - Weeks:
+      - "Fit": 03-models-optimization/week-05-linear-models.md
+      - "Trees, forests & the gap": 03-models-optimization/week-06-trees-forests.md
+      - "Boost": 03-models-optimization/week-07-boost.md
+      - "Choose": 03-models-optimization/week-08-choose.md
+    - "How models work":
+      - "Linear models": 03-models-optimization/linear-models.md
+      - "Tree-based models": 03-models-optimization/tree-models.md
 
   - "Representation & Systems":
     - Overview: 04-representation-systems/index.md

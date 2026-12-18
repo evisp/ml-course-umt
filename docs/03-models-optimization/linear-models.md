@@ -404,4 +404,4 @@ That list is useful and should be treated with suspicion in one specific way: wh
 - [Calculus for ML](../06-reference/calculus.md) — what minimising a loss means
 - [How tree-based models work](tree-models.md) — the companion page
 - [Week 05 · Fit](week-05-linear-models.md) — these models on the hotel data, with the numbers
-- Week 07 · Generalize — where the ridge table above comes from
+- [Week 06 · Trees, forests & the gap](week-06-trees-forests.md) — where ridge and lasso meet the gap between training and validation

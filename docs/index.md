@@ -136,7 +136,7 @@ A score of 95% because you leaked the answer is worth less than 71% you can defe
 
     ---
 
-    Weeks 5 to 9. Linear models, gradient descent, regularization, and why trees keep winning.
+    Weeks 5 to 8. Linear models, trees and forests, boosting, and how to choose a model you can defend.
 
     [:octicons-arrow-right-24: Enter block](03-models-optimization/index.md)
 

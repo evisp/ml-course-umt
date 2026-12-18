@@ -221,7 +221,7 @@ RandomizedSearchCV(model, {"clf__C": loguniform(1e-3, 1e2)},
     nested = cross_val_score(search, X_train, y_train, cv=outer, scoring="roc_auc")
     ```
 
-    Week 9 covers why this matters.
+    Week 8 covers why this matters.
 
 ## 9. Evaluating
 

@@ -1,7 +1,7 @@
 # Probability & Statistics
 
 !!! abstract "At a glance"
-    **You need this in:** Week 02 (splitting), Week 04 (metrics), Week 09 (model selection), and all of Project 2
+    **You need this in:** Week 02 (splitting), Week 04 (metrics), Week 08 (choosing a model), and all of Project 2
     **Estimated time:** 35 minutes
     **Assumed:** you know what a mean, a histogram, and a percentage are
 
@@ -197,7 +197,7 @@ calibrated = CalibratedClassifierCV(model, method="isotonic", cv=5).fit(X_train,
 ```
 
 !!! note "Where this lands"
-    Week 9, where calibration is one of the three things model selection asks you to check.
+    Week 8, where calibration is one of the checks made before a model is chosen.
 
 ---
 

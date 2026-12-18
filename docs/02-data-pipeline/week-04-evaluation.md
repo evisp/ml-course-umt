@@ -143,7 +143,7 @@ Many models are not, for ordinary reasons. Weighting classes to handle imbalance
     The cause is `class_weight="balanced"` from Week 3. It helped the model rank the rare late orders, and pushed every score upwards.
 
 !!! warning "Rank with them, threshold with them, never read 0.8 as 80%"
-    If anyone downstream will read your scores as chances, say in the model card that they are not. Turning scores into honest probabilities is called calibration, and it is Week 9. The [probability page](../06-reference/probability-statistics.md) introduces the idea.
+    If anyone downstream will read your scores as chances, say in the model card that they are not. Turning scores into honest probabilities is called calibration, and it is Week 8. The [probability page](../06-reference/probability-statistics.md) introduces the idea.
 
 !!! project "In your project"
     Draw a reliability diagram on validation. If your model is not calibrated, write that down, and make sure nothing in your report reads a score as a probability.
@@ -405,7 +405,7 @@ A score is not a decision: a threshold turns it into one, and the right threshol
 
 - [Mitchell et al., Model Cards for Model Reporting](https://arxiv.org/abs/1810.03993). The paper that introduced model cards, short and readable.
 - [scikit-learn, Tuning the decision threshold](https://scikit-learn.org/stable/modules/classification_threshold.html). Choosing thresholds from costs, including `TunedThresholdClassifierCV`.
-- [scikit-learn, Probability calibration](https://scikit-learn.org/stable/modules/calibration.html). Reliability diagrams and how calibration is fixed, ahead of Week 9.
+- [scikit-learn, Probability calibration](https://scikit-learn.org/stable/modules/calibration.html). Reliability diagrams and how calibration is fixed, ahead of Week 8.
 - [Choosing a metric](../06-reference/metrics.md) and [probability and statistics](../06-reference/probability-statistics.md) on this site.
 
 !!! quote

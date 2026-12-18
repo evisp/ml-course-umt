@@ -123,9 +123,9 @@ A good block ends with better questions than it started with. These are the ones
 
 | The question | Where it is answered |
 |---|---|
-| What is logistic regression actually doing when it fits? What do its weights mean? | [Week 05](../03-models-optimization/week-05-linear-models.md) and [Week 06](../03-models-optimization/week-06-optimization.md) |
-| Why did the tree lose to logistic regression here, and when do trees win? | [Week 07](../03-models-optimization/week-07-regularization.md) and [Week 08](../03-models-optimization/week-08-tree-models.md) |
-| Can the scores become honest probabilities? How do you compare many models fairly? | [Week 09](../03-models-optimization/week-09-model-selection.md) |
+| What is logistic regression actually doing when it fits? What do its weights mean? | [Week 05](../03-models-optimization/week-05-linear-models.md) and [How linear models work](../03-models-optimization/linear-models.md) |
+| Why did the tree lose to logistic regression here, and when do trees win? | [Week 06](../03-models-optimization/week-06-trees-forests.md) and [Week 07](../03-models-optimization/week-07-boost.md) |
+| Can the scores become honest probabilities? How do you compare many models fairly? | [Week 08](../03-models-optimization/week-08-choose.md) |
 | How do you notice when the world changes under a model that is already in use? | [Week 13](../04-representation-systems/week-13-ml-systems.md) |
 
 Block 2 keeps Olist as its running example, so the questions come with their data.

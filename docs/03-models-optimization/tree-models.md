@@ -372,6 +372,52 @@ Less readable than a forest, because the trees are not interchangeable — tree 
 
 If someone needs to see *how* a decision was made, fit a shallow tree alongside it and show them that, while being honest that it is not the model you are using.
 
+### Other boosting libraries
+
+`HistGradientBoosting` is one implementation of boosting among several. The idea is the same in all of them: small trees, added one at a time, each fixing part of what is left. They differ in how each tree is grown and in what is built in to stop it overfitting. The one you will meet most often outside scikit-learn is **XGBoost**.
+
+| | `HistGradientBoosting` | XGBoost |
+|---|---|---|
+| Comes with | scikit-learn | its own library: `conda install -c conda-forge xgboost` |
+| Grows each tree | leaf by leaf, best split first, up to `max_leaf_nodes` | level by level, up to `max_depth` |
+| Penalty on leaf values | `l2_regularization`, off by default | `reg_lambda`, on by default |
+| Penalty on adding a split | none built in | `gamma`: a split must improve the loss by at least this much |
+| Missing values | handled | handled |
+| Early stopping | built in, on a random slice of the training rows | `early_stopping_rounds`, on a validation set you pass in, so it can be your time-ordered one |
+
+Most knobs have a counterpart in the other library, under another name:
+
+| The idea | `HistGradientBoosting` | XGBoost |
+|---|---|---|
+| step size | `learning_rate` | `learning_rate` |
+| number of trees | `max_iter` | `n_estimators` |
+| size of each tree | `max_leaf_nodes` | `max_depth` |
+| smallest group in a leaf | `min_samples_leaf` | `min_child_weight` (similar, not identical) |
+| penalty on leaf values | `l2_regularization` | `reg_lambda` |
+
+XGBoost follows the scikit-learn interface, so it goes into the same `Pipeline` as everything else:
+
+```python
+from xgboost import XGBClassifier
+
+model = Pipeline([
+    ("prep", preprocessor),
+    ("model", XGBClassifier(
+        n_estimators=500,
+        learning_rate=0.1,
+        max_depth=6,
+        tree_method="hist",
+        random_state=42,
+    )),
+])
+```
+
+With the ordinal preprocessor, XGBoost treats each category code as a number and splits it into ranges, exactly as a random forest does.
+
+Two more you will see named: **LightGBM**, close in spirit to `HistGradientBoosting` and built for speed on very large data, and **CatBoost**, built around columns with many categories.
+
+Which one wins? On tables like this one, the difference between libraries is usually small next to the difference between a tuned and an untuned model, or between good and poor features. Week 07 measures it on the hotel data, with the same tuning budget for both.
+
 ---
 
 ## 4. What all three have in common { .section-label }
@@ -476,6 +522,7 @@ It is worth learning, and worth two warnings:
 | Show someone how it decides | `DecisionTreeClassifier(max_depth=4)` + `export_text` |
 | Good result, little tuning | `RandomForestClassifier(n_estimators=300, min_samples_leaf=20, n_jobs=-1)` |
 | Best score | `HistGradientBoostingClassifier(early_stopping=True)` |
+| Boosting outside scikit-learn | `XGBClassifier` / `XGBRegressor`, in the same `Pipeline` |
 | Encoding | ordinal codes, with `min_frequency` — never one-hot |
 | Scaling | not needed, ever |
 | Main brake on a tree | `max_depth`, or `min_samples_leaf` |
@@ -489,5 +536,6 @@ It is worth learning, and worth two warnings:
 - [scikit-learn: decision trees](https://scikit-learn.org/stable/modules/tree.html) and [ensembles](https://scikit-learn.org/stable/modules/ensemble.html)
 - [Permutation importance](https://scikit-learn.org/stable/modules/permutation_importance.html) — including sklearn's own write-up of the impurity bias
 - [SHAP documentation](https://shap.readthedocs.io/)
+- [XGBoost documentation](https://xgboost.readthedocs.io/), including its own list of parameters
 - [How linear models work](linear-models.md) — the companion page
 - [The dataset](dataset.md) — the splits, the floors, and what the columns mean
