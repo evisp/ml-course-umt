@@ -1211,3 +1211,28 @@
   -webkit-mask-image: var(--md-admonition-icon--taxi);
           mask-image: var(--md-admonition-icon--taxi);
 }
+
+/* ---- 21. Exam question bank ---------------------------------------------- */
+
+.md-typeset .level-badge {
+  display: inline-block;
+  padding: 0.04rem 0.5rem;
+  margin-right: 0.4rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  font-family: var(--course-display);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: 0.08em;
+  white-space: nowrap;
+}
+
+.md-typeset .level-recall   { color: var(--course-muted); }
+.md-typeset .level-analyse  { color: var(--course-primary); }
+.md-typeset .level-transfer { color: var(--course-accent); }
+
+.md-typeset p.step {
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--course-line);
+}
