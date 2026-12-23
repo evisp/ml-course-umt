@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://evisp.github.io/ml-course-umt/07-exam/formulas/">
       
       
-        <link rel="prev" href="../block-2/">
+        <link rel="prev" href="../block-3/">
       
       
         <link rel="next" href="../../06-reference/">
@@ -2056,6 +2056,8 @@
       
         
       
+        
+      
     
     
     
@@ -2156,6 +2158,34 @@
     
   
     Block 2 cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 3 cases
   
 
     
@@ -2295,6 +2325,17 @@
     <span class="md-ellipsis">
       
         Trees, forests and boosting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unlabeled-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unlabeled data
       
     </span>
   </a>
@@ -2645,6 +2686,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#unlabeled-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unlabeled data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#comparing-and-choosing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2974,6 +3026,78 @@
 </tr>
 </tbody>
 </table>
+<h2 class="section-label" id="unlabeled-data">Unlabeled data<a class="headerlink" href="#unlabeled-data" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Formula</th>
+<th>Use it to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distance between two rows</td>
+<td><span class="arithmatex">\( d(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2 + \dots} \)</span></td>
+<td>Decide which rows are close; every column counts in its own units</td>
+</tr>
+<tr>
+<td>Cluster centre</td>
+<td>the mean of the rows in the cluster</td>
+<td>Move a centre in k-means</td>
+</tr>
+<tr>
+<td>Inertia</td>
+<td><span class="arithmatex">\( \sum \text{(squared distance from each row to its centre)} \)</span></td>
+<td>Measure how tight a clustering is; it always falls as <span class="arithmatex">\(k\)</span> grows</td>
+</tr>
+<tr>
+<td>Silhouette of a row</td>
+<td><span class="arithmatex">\( s = \dfrac{b - a}{\max(a, b)} \)</span>, with <span class="arithmatex">\(a\)</span> the mean distance to its own cluster and <span class="arithmatex">\(b\)</span> to the nearest other one</td>
+<td>See whether a row is well placed (near 1), on a border (near 0) or misplaced (negative)</td>
+</tr>
+<tr>
+<td>Silhouette of a clustering</td>
+<td>the average of <span class="arithmatex">\(s\)</span> over all rows</td>
+<td>Compare numbers of clusters by separation</td>
+</tr>
+<tr>
+<td>Adjusted Rand index</td>
+<td>1 for identical groupings, about 0 for chance agreement</td>
+<td>Compare two clusterings, or a clustering with a label kept aside</td>
+</tr>
+<tr>
+<td>Explained variance ratio</td>
+<td>the share of the total spread carried by one component</td>
+<td>See how much a component keeps</td>
+</tr>
+<tr>
+<td>Cumulative share</td>
+<td>the sum of the first <span class="arithmatex">\(k\)</span> ratios</td>
+<td>Choose how many components to keep</td>
+</tr>
+<tr>
+<td>Score on a component</td>
+<td><span class="arithmatex">\( \sum \text{loading} \times \text{standardised value} \)</span></td>
+<td>Place a row along a component</td>
+</tr>
+<tr>
+<td>Rebuild</td>
+<td>average row <span class="arithmatex">\( + \)</span> the scores times the components</td>
+<td>See what <span class="arithmatex">\(k\)</span> components keep; a large rebuild error marks an unusual row</td>
+</tr>
+<tr>
+<td>Storage saving</td>
+<td><span class="arithmatex">\( \dfrac{\text{original columns}}{k} \)</span></td>
+<td>Say how much smaller the data becomes</td>
+</tr>
+<tr>
+<td>Rows flagged</td>
+<td>contamination <span class="arithmatex">\( \times \)</span> number of rows</td>
+<td>Know in advance how many rows an isolation forest will flag</td>
+</tr>
+</tbody>
+</table>
 <h2 class="section-label" id="comparing-and-choosing">Comparing and choosing<a class="headerlink" href="#comparing-and-choosing" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -3026,7 +3150,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 18, 2026 09:49:00 UTC">December 18, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 23, 2026 13:17:25 UTC">December 23, 2026</span>
   </span>
 
     
@@ -3064,7 +3188,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../block-2/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Block 2 cases">
+          <a href="../block-3/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Block 3 cases">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -3074,7 +3198,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Block 2 cases
+                Block 3 cases
               </div>
             </div>
           </a>

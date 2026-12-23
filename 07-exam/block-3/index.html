@@ -1,0 +1,3693 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Third-year Bachelor course in Machine Learning — University Metropolitan Tirana">
+      
+      
+        <meta name="author" content="Evis Plaku">
+      
+      
+        <link rel="canonical" href="https://evisp.github.io/ml-course-umt/07-exam/block-3/">
+      
+      
+        <link rel="prev" href="../block-2/">
+      
+      
+        <link rel="next" href="../formulas/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Block 3 cases - Machine Learning — UMT</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#block-3-cases" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Machine Learning — UMT" class="md-header__button md-logo" aria-label="Machine Learning — UMT" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Machine Learning — UMT
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Block 3 cases
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/evisp/ml-course-umt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    evisp/ml-course-umt
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../00-course/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Course
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../01-toolkit/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Toolkit
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02-data-pipeline/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Data & Pipeline
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../03-models-optimization/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Models & Optimization
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../04-representation-systems/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Representation & Systems
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../05-projects/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Projects
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Exam
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../06-reference/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Machine Learning — UMT" class="md-nav__button md-logo" aria-label="Machine Learning — UMT" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Machine Learning — UMT
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/evisp/ml-course-umt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    evisp/ml-course-umt
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../00-course/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Course
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../00-course/grading/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grading
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-toolkit/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Toolkit
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Toolkit
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/environment-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Environment setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/git-and-github/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git & GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/vscode-jupyter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VS Code & Jupyter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/python-refresher/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python refresher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/numpy-pandas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NumPy & pandas refresher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-toolkit/repo-conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project repo conventions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data-pipeline/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data & Pipeline
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data & Pipeline
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data-pipeline/week-01-problem-framing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem framing & baselines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data-pipeline/week-02-data-quality/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data quality & splitting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data-pipeline/week-03-feature-engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data-pipeline/week-04-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evaluation & error analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data-pipeline/review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 1 in review
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../03-models-optimization/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Models & Optimization
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Models & Optimization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/dataset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The dataset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weeks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weeks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/week-05-linear-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/week-06-trees-forests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, forests & the gap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/week-07-boost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Boost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/week-08-choose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How models work
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    How models work
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/linear-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linear models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-models-optimization/tree-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tree-based models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../04-representation-systems/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Representation & Systems
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Representation & Systems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weeks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weeks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-09-clustering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clustering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-10-dimensionality-reduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dimensionality reduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-11-unlabeled-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unlabeled data in a real city
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-12-ml-systems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    From notebook to service
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-13-capstone-studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capstone studio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-representation-systems/week-14-synthesis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../05-projects/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-projects/project-1-pipeline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project 1: Validated baseline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-projects/project-2-comparison/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project 2: Model comparison
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-projects/project-3-capstone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project 3: Capstone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-projects/rubrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rubrics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-projects/submission-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submission guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exam
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Exam
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 1 cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 2 cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 3 cases
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Block 3 cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#clustering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clustering
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Clustering">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-1-who-is-close-to-whom-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 1 · Who is close to whom?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-2-k-means-by-hand-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 2 · K-means by hand
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-3-how-many-groups-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 3 · How many groups?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-4-the-silhouette-of-three-points-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 4 · The silhouette of three points
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-5-name-them-then-check-them-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 5 · Name them, then check them
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dimensionality-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dimensionality reduction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dimensionality reduction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-6-how-many-components-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 6 · How many components?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-7-reading-a-component-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 7 · Reading a component
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-8-reading-a-t-sne-map-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 8 · Reading a t-SNE map
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unusual-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unusual rows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unusual rows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-9-few-cuts-very-unusual-week-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 9 · Few cuts, very unusual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-10-look-then-decide-week-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 10 · Look, then decide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-this-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        After this set
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formula sheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../06-reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-reference/linear-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linear algebra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-reference/calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Calculus for ML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-reference/probability-statistics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Probability & statistics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-reference/metrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Choosing a metric
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-reference/sklearn-cheatsheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    scikit-learn cheatsheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#clustering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clustering
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Clustering">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-1-who-is-close-to-whom-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 1 · Who is close to whom?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-2-k-means-by-hand-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 2 · K-means by hand
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-3-how-many-groups-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 3 · How many groups?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-4-the-silhouette-of-three-points-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 4 · The silhouette of three points
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-5-name-them-then-check-them-week-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 5 · Name them, then check them
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dimensionality-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dimensionality reduction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dimensionality reduction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-6-how-many-components-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 6 · How many components?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-7-reading-a-component-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 7 · Reading a component
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-8-reading-a-t-sne-map-week-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 8 · Reading a t-SNE map
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unusual-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unusual rows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unusual rows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#case-9-few-cuts-very-unusual-week-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 9 · Few cuts, very unusual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-10-look-then-decide-week-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case 10 · Look, then decide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-this-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        After this set
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Exam
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/evisp/ml-course-umt/edit/main/docs/07-exam/block-3.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="block-3-cases">Block 3 · Cases<a class="headerlink" href="#block-3-cases" title="Permanent link">&para;</a></h1>
+<p class="block-sub">Ten cases on clustering, dimensionality reduction and unusual rows.</p>
+
+<p>Each case gives you a situation and asks three things about it: what the idea is (<strong>Recall</strong>, 2 points), what the numbers show (<strong>Analyse</strong>, 3 points), and what you would do (<strong>Transfer</strong>, 3 points). That is the shape of every exam question. None of the cases uses a course dataset; the ideas are the same everywhere.</p>
+<div class="admonition tip">
+<p class="admonition-title">How to use this</p>
+<p>Write all three steps <strong>before</strong> you open anything. Use the formulas given with each case; you do not need to know them by heart. Without labels, most step c answers are a choice you argue for: the marks are for the argument, not for one right number.</p>
+</div>
+<p><span class="level-badge level-recall">Recall · 2</span> <span class="level-badge level-analyse">Analyse · 3</span> <span class="level-badge level-transfer">Transfer · 3</span> · the <a href="../formulas/">formula sheet</a> has everything on one page.</p>
+<hr />
+<h2 class="section-label" id="clustering">Clustering<a class="headerlink" href="#clustering" title="Permanent link">&para;</a></h2>
+<h3 id="case-1-who-is-close-to-whom-week-09">Case 1 · Who is close to whom? <span class="week-badge">Week 09</span><a class="headerlink" href="#case-1-who-is-close-to-whom-week-09" title="Permanent link">&para;</a></h3>
+<p>A gym wants to group its members. Three of them:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Member</th>
+<th style="text-align: center;">Age (years)</th>
+<th style="text-align: center;">Spending per year (€)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">600</td>
+</tr>
+<tr>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">52</td>
+<td style="text-align: center;">620</td>
+</tr>
+<tr>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">27</td>
+<td style="text-align: center;">1,400</td>
+</tr>
+</tbody>
+</table>
+<p>Across all members, age has mean 38 and standard deviation 12; spending has mean €900 and standard deviation €400.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Distance <span class="arithmatex">\( = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2} \)</span> · Standardised value <span class="arithmatex">\( z = \frac{x - \text{mean}}{\text{sd}} \)</span></p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What distance does k-means use between two rows? Why do the units of each column matter for it?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Compute the three distances (A–B, A–C, B–C) on the raw values, then on standardised values. Which pair is closest each time?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> Spending is very skewed: most members spend a few hundred euros and a few spend thousands. What else would you do to it before clustering, and what does that change about which members count as similar?</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>On the raw values, how big is a difference of 27 years next to a difference of €800?</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> The straight-line (Euclidean) distance: the square root of the sum of squared differences, column by column. Each column adds its difference in its own units, so a column measured in hundreds of euros outweighs one measured in tens of years, whatever either means.</p>
+<p><strong>b.</strong> Raw: A–B <span class="arithmatex">\(= \sqrt{27^2 + 20^2} \approx 33.6\)</span>, A–C <span class="arithmatex">\(\approx 800.0\)</span>, B–C <span class="arithmatex">\(\approx 780.4\)</span>. A and B are "closest", although they are 27 years apart, because they spend almost the same. Standardised: A is (−1.08, −0.75), B is (1.17, −0.70), C is (−0.92, 1.25). A–B <span class="arithmatex">\(\approx 2.25\)</span>, A–C <span class="arithmatex">\(\approx 2.01\)</span>, B–C <span class="arithmatex">\(\approx 2.85\)</span>. Now A and C are closest: the same age, and a spending gap of two standard deviations counts about as much as an age gap of two.</p>
+<p><strong>c.</strong> Take the logarithm of spending first, then standardise. On a log scale, €600 against €1,400 is "a little over twice as much", the same as €3,000 against €7,000; on the raw scale the second gap would be five times larger. Similarity becomes "spends in the same proportion" rather than "spends the same number of euros", and the few very large spenders stop deciding every distance.</p>
+<p><strong>What earns the marks.</strong> a (2): Euclidean distance and why units matter. b (3): all six distances, near enough, and the two different closest pairs. c (3): the log transform with a reason, and what it changes about similarity.</p>
+<p><strong>Common wrong turn.</strong> "Standardising fixes everything." It puts columns on the same scale, but it keeps the long tail: a member ten standard deviations out still dominates.</p>
+</details>
+<h3 id="case-2-k-means-by-hand-week-09">Case 2 · K-means by hand <span class="week-badge">Week 09</span><a class="headerlink" href="#case-2-k-means-by-hand-week-09" title="Permanent link">&para;</a></h3>
+<p>A courier wants two depots for six regular stops, at grid positions (in km):</p>
+<table>
+<thead>
+<tr>
+<th>Stop</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Position</td>
+<td style="text-align: center;">(1, 1)</td>
+<td style="text-align: center;">(1, 3)</td>
+<td style="text-align: center;">(2, 2)</td>
+<td style="text-align: center;">(6, 5)</td>
+<td style="text-align: center;">(7, 7)</td>
+<td style="text-align: center;">(8, 6)</td>
+</tr>
+</tbody>
+</table>
+<p>K-means with k = 2 starts with centres at (2, 2) and (4, 4).</p>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Squared distance <span class="arithmatex">\( = (x_1 - y_1)^2 + (x_2 - y_2)^2 \)</span> · Centre <span class="arithmatex">\( = \)</span> mean of its points · Inertia <span class="arithmatex">\( = \)</span> sum of squared distances from each point to its centre</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What are the two steps k-means repeats, and what quantity does it make smaller?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Do one round: assign each stop to its nearest centre, then move each centre. Compute the inertia with the starting centres and with the moved ones. Would a second round change anything?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> A colleague runs k-means once and gets a much worse answer from another start. Explain how a start can end badly, and what scikit-learn does to protect you.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>The centre at (2, 2) sits on one of the stops.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> Assign every point to its nearest centre; move every centre to the mean of its points. Each step lowers the inertia, the total squared distance from points to their centres, so the process stops.</p>
+<p><strong>b.</strong> Stops 1, 2, 3 are nearest (2, 2); stops 4, 5, 6 are nearest (4, 4). Squared distances: 2, 2, 0 and 5, 18, 20: inertia <strong>47</strong>. New centres: (1.33, 2) and (7, 6). Squared distances: 1.11, 1.11, 0.44 and 2, 1, 1: inertia <strong>6.67</strong>. A second round assigns every stop to the same centre, so nothing moves: it has converged.</p>
+<p><strong>c.</strong> K-means only ever improves the current answer, step by step, so it stops at the first arrangement it cannot improve, which need not be the best one. For example, two starting centres inside the same group can split that group and leave the other two groups sharing one centre. Scikit-learn runs k-means several times from different random starts (<code>n_init</code>) and keeps the run with the lowest inertia, and uses a careful way of choosing starts (k-means++).</p>
+<p><strong>What earns the marks.</strong> a (2): both steps and the inertia. b (3): the assignment, both inertias, the new centres, and convergence. c (3): why a start can end badly, with an example, and the several-starts remedy.</p>
+<p><strong>Common wrong turn.</strong> Computing the new centres from the starting centres, or forgetting to square the distances in the inertia.</p>
+</details>
+<h3 id="case-3-how-many-groups-week-09">Case 3 · How many groups? <span class="week-badge">Week 09</span><a class="headerlink" href="#case-3-how-many-groups-week-09" title="Permanent link">&para;</a></h3>
+<p>A supermarket clustered 8,000 loyalty-card shoppers for several values of k.</p>
+<table>
+<thead>
+<tr>
+<th>k</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inertia</td>
+<td style="text-align: center;">41,200</td>
+<td style="text-align: center;">33,900</td>
+<td style="text-align: center;">28,800</td>
+<td style="text-align: center;">25,600</td>
+<td style="text-align: center;">23,500</td>
+<td style="text-align: center;">21,900</td>
+</tr>
+<tr>
+<td>Silhouette</td>
+<td style="text-align: center;">0.31</td>
+<td style="text-align: center;">0.27</td>
+<td style="text-align: center;">0.24</td>
+<td style="text-align: center;">0.25</td>
+<td style="text-align: center;">0.21</td>
+<td style="text-align: center;">0.20</td>
+</tr>
+<tr>
+<td>Stability (0 to 1)</td>
+<td style="text-align: center;">0.92</td>
+<td style="text-align: center;">0.81</td>
+<td style="text-align: center;">0.74</td>
+<td style="text-align: center;">0.48</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0.43</td>
+</tr>
+<tr>
+<td>Smallest cluster</td>
+<td style="text-align: center;">3,100</td>
+<td style="text-align: center;">1,450</td>
+<td style="text-align: center;">980</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Silhouette of a point <span class="arithmatex">\( = \frac{b - a}{\max(a, b)} \)</span>, averaged over all points · Stability: average adjusted Rand index between the clustering and clusterings of resampled data (1 = the same groups, 0 = chance)</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What does the silhouette measure? What does stability measure?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> How much does the inertia fall at each step? Is there an elbow? Which k does the silhouette prefer? What goes wrong from k = 5, and why does the silhouette go <i>up</i> there?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> The marketing team can run at most four campaigns. Choose k, and write the one-sentence argument you would give them.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>A cluster of two people out of 8,000.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> The silhouette measures separation: how much closer each point is to its own cluster than to the next one, averaged. Stability measures repeatability: whether resampling the data gives the same groups.</p>
+<p><strong>b.</strong> Inertia falls by 7,300, 5,100, 3,200, 2,100 and 1,600: a smooth curve with, at most, a soft bend around 4. The silhouette is highest at k = 2. From k = 5 one cluster holds just two shoppers, and stability collapses from 0.74 to 0.48. The silhouette rises slightly at 5 because two extreme shoppers in a cluster of their own are very well separated: separation, not usefulness.</p>
+<p><strong>c.</strong> k = 4. "Four groups is the most detail the team can act on; every group has nearly a thousand shoppers or more; the groups are still fairly stable when we resample (0.74); and five groups would spend a whole segment on two unusual customers, who should be checked separately." Two groups is defensible too, if argued, but it says little the team does not already know.</p>
+<p><strong>What earns the marks.</strong> a (2): both measures. b (3): the drops, the absence of a sharp elbow, the silhouette's preference, the tiny cluster with its explanation. c (3): a choice within the team's limit, with size, stability and the tiny cluster in the argument.</p>
+<p><strong>Common wrong turn.</strong> Picking k = 5 because its silhouette is higher than at 4, without reading the smallest-cluster row.</p>
+</details>
+<h3 id="case-4-the-silhouette-of-three-points-week-09">Case 4 · The silhouette of three points <span class="week-badge">Week 09</span><a class="headerlink" href="#case-4-the-silhouette-of-three-points-week-09" title="Permanent link">&para;</a></h3>
+<p>A music app clustered its listeners by taste. For three listeners, <em>a</em> is the average distance to the other members of their own cluster, and <em>b</em> the average distance to the members of the nearest other cluster.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Listener</th>
+<th style="text-align: center;">a</th>
+<th style="text-align: center;">b</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">P</td>
+<td style="text-align: center;">0.8</td>
+<td style="text-align: center;">3.2</td>
+</tr>
+<tr>
+<td style="text-align: center;">Q</td>
+<td style="text-align: center;">2.0</td>
+<td style="text-align: center;">2.1</td>
+</tr>
+<tr>
+<td style="text-align: center;">R</td>
+<td style="text-align: center;">2.6</td>
+<td style="text-align: center;">1.7</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p><span class="arithmatex">\( s = \frac{b - a}{\max(a, b)} \)</span>, between −1 and 1</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> In words, what are <i>a</i> and <i>b</i> for a point?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Compute the silhouette of each listener. Which one is well placed, which one sits on a border, and which one is probably in the wrong cluster?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> One clustering of listeners has an average silhouette of 0.71, another 0.18. What does each say about the listeners? Does 0.18 make the second clustering useless?</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>A negative silhouette means <em>b</em> is smaller than <em>a</em>.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> <em>a</em> is how far the point is, on average, from the rest of its own group; <em>b</em> is how far it is, on average, from the nearest group it is not in.</p>
+<p><strong>b.</strong> P: <span class="arithmatex">\((3.2 - 0.8)/3.2 = 0.75\)</span>, well inside its cluster. Q: <span class="arithmatex">\((2.1 - 2.0)/2.1 \approx 0.05\)</span>, on the border, about as close to the next cluster as to its own. R: <span class="arithmatex">\((1.7 - 2.6)/2.6 \approx -0.35\)</span>, closer to another cluster than to its own: probably in the wrong one.</p>
+<p><strong>c.</strong> At 0.71 the listeners fall into well-separated groups. At 0.18 they form one continuous cloud with denser regions, and the clusters are borders drawn through it. That is common for people, and not useless: the groups can still be stable, nameable and worth acting on. It means the borders are soft, so a listener near one should not be treated as firmly in either group.</p>
+<p><strong>What earns the marks.</strong> a (2): both definitions. b (3): three values and three correct readings. c (3): what each value says about the data, and why a low value does not by itself condemn a segmentation.</p>
+<p><strong>Common wrong turn.</strong> Reading the silhouette as accuracy ("the clustering is 18% correct").</p>
+</details>
+<h3 id="case-5-name-them-then-check-them-week-09">Case 5 · Name them, then check them <span class="week-badge">Week 09</span><a class="headerlink" href="#case-5-name-them-then-check-them-week-09" title="Permanent link">&para;</a></h3>
+<p>A mobile app clustered its users into four segments. Each value is the segment's median as a multiple of the typical user's. The plan each user pays for (free or premium) was kept out of the clustering.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: center;">Segment A · 40%</th>
+<th style="text-align: center;">Segment B · 22%</th>
+<th style="text-align: center;">Segment C · 25%</th>
+<th style="text-align: center;">Segment D · 13%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sessions per week</td>
+<td style="text-align: center;">×0.6</td>
+<td style="text-align: center;">×2.4</td>
+<td style="text-align: center;">×1.6</td>
+<td style="text-align: center;">×0.2</td>
+</tr>
+<tr>
+<td>Minutes per session</td>
+<td style="text-align: center;">×0.7</td>
+<td style="text-align: center;">×1.8</td>
+<td style="text-align: center;">×0.6</td>
+<td style="text-align: center;">×1.9</td>
+</tr>
+<tr>
+<td>Features used</td>
+<td style="text-align: center;">×0.8</td>
+<td style="text-align: center;">×2.0</td>
+<td style="text-align: center;">×0.9</td>
+<td style="text-align: center;">×0.5</td>
+</tr>
+<tr>
+<td>Purchases</td>
+<td style="text-align: center;">×0.2</td>
+<td style="text-align: center;">×3.1</td>
+<td style="text-align: center;">×1.2</td>
+<td style="text-align: center;">×0.0</td>
+</tr>
+<tr>
+<td>Days since last opened</td>
+<td style="text-align: center;">×2.5</td>
+<td style="text-align: center;">×0.3</td>
+<td style="text-align: center;">×0.4</td>
+<td style="text-align: center;">×6.0</td>
+</tr>
+<tr>
+<td><strong>Share on the premium plan</strong></td>
+<td style="text-align: center;">8%</td>
+<td style="text-align: center;">62%</td>
+<td style="text-align: center;">48%</td>
+<td style="text-align: center;">3%</td>
+</tr>
+</tbody>
+</table>
+<p>The adjusted Rand index between the segments and the plan is 0.21.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Adjusted Rand index: 1 when two groupings are identical, about 0 when they agree no more than chance</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What is a segment's profile? What does the adjusted Rand index compare?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Name each segment in a few words from its profile. Which segments follow the plan, and which mix it? What does 0.21 tell you?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> A manager wants to (1) train a classifier that predicts each user's segment, and (2) call the clustering wrong because it does not match the plans. Answer both.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>Read each column of the table as "what makes this group different".</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> A profile describes a segment by a typical value (here the median) of each column, compared with all users. The adjusted Rand index compares two ways of grouping the same users, here segments against plans.</p>
+<p><strong>b.</strong> A: "drifting away" (fewer, shorter sessions, opened over twice as long ago). B: "power users" (more of everything, three times the purchases). C: "quick daily checkers" (frequent but short sessions). D: "dormant explorers" (long sessions long ago, nothing bought). B is mostly premium and A and D almost entirely free, but C is split nearly half and half. 0.21 says segments and plans are related, far from identical: the clustering found how people use the app, the plan records what they pay.</p>
+<p><strong>c.</strong> (1) It can make sense: to assign new users to segments without rerunning the clustering. But the segments are a description, not a fact, so the classifier learns to copy a description; in most cases it is simpler to keep the fitted scaler and centres and assign each new user to the nearest centre. (2) No. The plan is one way of grouping users; nobody asked the clustering to find it. Segment C, where half are premium and half are not, is the interesting result: same habits, different plan, a natural group to offer an upgrade to.</p>
+<p><strong>What earns the marks.</strong> a (2): profile and adjusted Rand index. b (3): four sensible names with evidence, the mixing segment identified, and a reading of 0.21. c (3): a careful answer to both, with nearest-centre assignment and "clusters are not classes".</p>
+<p><strong>Common wrong turn.</strong> Naming segments by size ("the big one") or by plan, rather than from the profile.</p>
+</details>
+<hr />
+<h2 class="section-label" id="dimensionality-reduction">Dimensionality reduction<a class="headerlink" href="#dimensionality-reduction" title="Permanent link">&para;</a></h2>
+<h3 id="case-6-how-many-components-week-10">Case 6 · How many components? <span class="week-badge">Week 10</span><a class="headerlink" href="#case-6-how-many-components-week-10" title="Permanent link">&para;</a></h3>
+<p>A factory records 120 sensor readings per machine every minute. PCA on a month of readings gives these explained variance ratios for the first ten components:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Share of variance</td>
+<td style="text-align: center;">0.38</td>
+<td style="text-align: center;">0.21</td>
+<td style="text-align: center;">0.12</td>
+<td style="text-align: center;">0.07</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">0.04</td>
+<td style="text-align: center;">0.03</td>
+<td style="text-align: center;">0.02</td>
+<td style="text-align: center;">0.02</td>
+<td style="text-align: center;">0.01</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Cumulative share after <span class="arithmatex">\(k\)</span> components <span class="arithmatex">\( = \)</span> sum of the first <span class="arithmatex">\(k\)</span> ratios · Storage saving <span class="arithmatex">\( = \frac{\text{original columns}}{k} \)</span></p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What is a principal component, and what does its explained variance ratio say?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Compute the cumulative share for one to ten components. How many keep 80%, and how many keep 90%? How many times smaller is the data in each case?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> Choose a number of components for three jobs: a plot for the maintenance team, clustering the machines, and compressing the archive. Then say how you would choose it if the components were going into a model that predicts breakdowns.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>The jobs need different things from the same components.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> A component is a direction through the data, a weighted mix of the original columns, chosen to carry as much of the remaining spread as possible. Its ratio is the share of the total spread it carries.</p>
+<p><strong>b.</strong> Cumulative: 0.38, 0.59, 0.71, 0.78, 0.83, 0.87, 0.90, 0.92, 0.94, 0.95. Four components keep 78%, so <strong>five</strong> are needed for 80% (83%); <strong>seven</strong> keep 90%. The data becomes <span class="arithmatex">\(120/5 = 24\)</span> times smaller, or <span class="arithmatex">\(120/7 \approx 17\)</span> times.</p>
+<p><strong>c.</strong> Plot: two components, keeping 59%; say on the plot that the rest is not shown. Clustering: five to seven, which keep 80 to 90%, so distances stay nearly the same at a fraction of the cost. Archive: as many as the accuracy of the rebuilt readings requires, probably more than ten, and check the rebuild error on the readings that matter most. For a model, treat the number like any other setting: try a few values and choose on validation data, because a component with little variance can still carry exactly the signal of a coming breakdown.</p>
+<p><strong>What earns the marks.</strong> a (2): what a component is and what the ratio means. b (3): the cumulative shares, five and seven, and both savings. c (3): different numbers for different jobs, each with a reason, and validation for the model.</p>
+<p><strong>Common wrong turn.</strong> One number for every job, or "always keep 95%".</p>
+</details>
+<h3 id="case-7-reading-a-component-week-10">Case 7 · Reading a component <span class="week-badge">Week 10</span><a class="headerlink" href="#case-7-reading-a-component-week-10" title="Permanent link">&para;</a></h3>
+<p>A school ran PCA on its students' marks in six subjects, after standardising each subject. The first two components (58% and 24% of the variance) have these loadings:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: center;">Maths</th>
+<th style="text-align: center;">Physics</th>
+<th style="text-align: center;">Chemistry</th>
+<th style="text-align: center;">Literature</th>
+<th style="text-align: center;">History</th>
+<th style="text-align: center;">Languages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Component 1</td>
+<td style="text-align: center;">0.41</td>
+<td style="text-align: center;">0.40</td>
+<td style="text-align: center;">0.39</td>
+<td style="text-align: center;">0.42</td>
+<td style="text-align: center;">0.40</td>
+<td style="text-align: center;">0.43</td>
+</tr>
+<tr>
+<td>Component 2</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0.43</td>
+<td style="text-align: center;">0.41</td>
+<td style="text-align: center;">−0.41</td>
+<td style="text-align: center;">−0.40</td>
+<td style="text-align: center;">−0.42</td>
+</tr>
+</tbody>
+</table>
+<p>One student's standardised marks are: Maths 1.2, Physics 1.0, Chemistry 0.8, Literature −0.5, History −0.3, Languages −0.6.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Score on a component <span class="arithmatex">\( = \sum (\text{loading} \times \text{standardised value}) \)</span></p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What is a loading? Why were the marks standardised before PCA?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Give each component a short name from its loadings. Compute the student's score on both components, and describe the student in one sentence.</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> A colleague ran the same PCA without standardising, on a year when one subject was marked out of 1,000 and the others out of 10. What will component 1 be, and what do you tell them?</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>Component 1 weighs every subject about equally. Component 2 has two signs.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> A loading is the weight of one original column in a component: how much that column contributes to the direction. Standardising puts every subject on the same scale, so that a subject with a wider spread of marks does not decide the directions by itself.</p>
+<p><strong>b.</strong> Component 1, all weights about equal and positive: "overall level", strong in everything or weak in everything. Component 2, sciences positive and humanities negative: "sciences against humanities". Scores: component 1 <span class="arithmatex">\(= 0.49 + 0.40 + 0.31 - 0.21 - 0.12 - 0.26 \approx 0.62\)</span>; component 2 <span class="arithmatex">\(= 0.54 + 0.43 + 0.33 + 0.21 + 0.12 + 0.25 \approx 1.88\)</span>. A student a little above average overall, with a strong lean towards the sciences.</p>
+<p><strong>c.</strong> Component 1 will be almost exactly the subject marked out of 1,000: its spread, in its units, is about a hundred times larger than any other, so it is the direction of most variance on its own. Tell them to standardise each subject first (or convert all marks to the same scale): PCA finds spread, and spread depends on units.</p>
+<p><strong>What earns the marks.</strong> a (2): loading and the reason for standardising. b (3): two names, both scores, and a one-sentence description. c (3): the dominating subject with the reason, and the fix.</p>
+<p><strong>Common wrong turn.</strong> Reading component 2's negative loadings as "bad at humanities". The sign only says which way the component points; the student's score is what places them.</p>
+</details>
+<h3 id="case-8-reading-a-t-sne-map-week-10">Case 8 · Reading a t-SNE map <span class="week-badge">Week 10</span><a class="headerlink" href="#case-8-reading-a-t-sne-map-week-10" title="Permanent link">&para;</a></h3>
+<p>A shop turned 20,000 customer reviews into vectors of 384 numbers and drew them with t-SNE. On the map there are five islands. The island of delivery complaints is three times larger than the island of sizing complaints, and sits far away from it, near the island of packaging complaints. A colleague runs t-SNE again with another seed: the five islands come back, but in different places.</p>
+<div class="admonition abstract">
+<p class="admonition-title">What t-SNE does</p>
+<p>Places points on the page so that each point's nearest neighbours in the full data stay near it. It does not try to keep sizes or large distances.</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> What does t-SNE try to keep when it draws a map, and what does it not try to keep?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> For each statement, say whether the map supports it, with a reason: (1) reviews in the same island are similar; (2) delivery complaints are three times more varied than sizing complaints; (3) delivery complaints are very different from sizing complaints; (4) delivery and packaging complaints are related; (5) there are about five kinds of review; (6) the first run was wrong.</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> What would you report to the product team from this map, and what would you check before reporting it? A new review arrives tomorrow: can you place it on this map?</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>Only one kind of distance on a t-SNE map can be trusted.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> It keeps each point's nearest neighbours close to it. It does not keep the size of groups, the distances between groups, or the empty space around them.</p>
+<p><strong>b.</strong> (1) Supported: closeness is what t-SNE keeps. (2) Not supported: island size means little. (3) Not supported: distance between islands means little. (4) Weakly at most: nearness of whole islands is not reliable; check it in the original vectors. (5) Partly: five islands came back with another seed, a reasonable hint of five kinds, but count them with a clustering, not by eye. (6) No: different positions with the same islands is what t-SNE does; neither run is wrong.</p>
+<p><strong>c.</strong> Report that the reviews fall into about five kinds, name them by reading reviews from each island, and give their sizes by counting reviews, not by measuring islands. Before reporting, cluster the original vectors and check the groups match the islands, and look at a sample from each. A new review cannot be placed on the existing map: t-SNE has no way to add a point. Assign it to the nearest cluster in the original vectors instead.</p>
+<p><strong>What earns the marks.</strong> a (2): what is kept and what is not. b (3): at least five of six judged correctly with reasons. c (3): what to report and how to check it, and the answer about new points.</p>
+<p><strong>Common wrong turn.</strong> Measuring island sizes or gaps on the map and reporting them as findings.</p>
+</details>
+<hr />
+<h2 class="section-label" id="unusual-rows">Unusual rows<a class="headerlink" href="#unusual-rows" title="Permanent link">&para;</a></h2>
+<h3 id="case-9-few-cuts-very-unusual-week-11">Case 9 · Few cuts, very unusual <span class="week-badge">Week 11</span><a class="headerlink" href="#case-9-few-cuts-very-unusual-week-11" title="Permanent link">&para;</a></h3>
+<p>An insurer fits an isolation forest to 5,000 car-insurance claims, with <code>contamination=0.02</code>. For six claims, the average number of random cuts needed to isolate them:</p>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th style="text-align: center;">C1</th>
+<th style="text-align: center;">C2</th>
+<th style="text-align: center;">C3</th>
+<th style="text-align: center;">C4</th>
+<th style="text-align: center;">C5</th>
+<th style="text-align: center;">C6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Average cuts</td>
+<td style="text-align: center;">11.8</td>
+<td style="text-align: center;">4.1</td>
+<td style="text-align: center;">12.6</td>
+<td style="text-align: center;">6.3</td>
+<td style="text-align: center;">12.1</td>
+<td style="text-align: center;">9.0</td>
+</tr>
+</tbody>
+</table>
+<p>One more claim, C7, looks ordinary in every column (car, driver, time, place, repair shop) except the amount, which is a hundred times the usual.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Formulas you can use</p>
+<p>Fewer cuts on average <span class="arithmatex">\( = \)</span> more unusual · Rows flagged <span class="arithmatex">\( = \)</span> contamination <span class="arithmatex">\( \times \)</span> number of rows</p>
+</div>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> How does an isolation forest score a row? What does <code>contamination</code> set?</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Rank the six claims from most to least unusual. How many of the 5,000 claims will be flagged? Where would you expect C7 to rank, and why?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> A manager says: "The model shows that 2% of our claims are fraud." Reply. Then say what you would add so that claims like C7 are caught.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>Who chose the 2%?</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> It builds many random trees, each cutting the data on random columns at random values until every row is alone; a row isolated after few cuts, on average, is unusual. <code>contamination</code> is the share of rows you choose to flag: the strangest that share, whatever is there.</p>
+<p><strong>b.</strong> Most to least unusual: C2 (4.1), C4 (6.3), C6 (9.0), C1 (11.8), C5 (12.1), C3 (12.6). Flagged: <span class="arithmatex">\(0.02 \times 5{,}000 = 100\)</span> claims. C7 may rank surprisingly low: a cut on the amount isolates it quickly, but most cuts fall on the other columns, where it is ordinary, so its average number of cuts may not be small enough to put it in the top 100.</p>
+<p><strong>c.</strong> No: 2% is the share <strong>we asked</strong> the forest to flag, not something it found, and unusual is not the same as fraudulent. The 100 flagged claims are a list to check; most may be honest but unusual (a rare car, a large accident). To catch claims like C7, add simple rules for values that are suspicious on their own, such as an amount far above what the same repair usually costs, next to the model.</p>
+<p><strong>What earns the marks.</strong> a (2): the scoring and what <code>contamination</code> sets. b (3): the ranking, 100 flagged, and the reason C7 can slip through. c (3): the correction of the 2% claim, unusual is not fraud, and a rule for single extreme values.</p>
+<p><strong>Common wrong turn.</strong> Reading the number of cuts as a probability of fraud.</p>
+</details>
+<h3 id="case-10-look-then-decide-week-11">Case 10 · Look, then decide <span class="week-badge">Week 11</span><a class="headerlink" href="#case-10-look-then-decide-week-11" title="Permanent link">&para;</a></h3>
+<p>A hospital records a monthly summary for each of its 2,400 bedside monitors: hours in use, alarms per day, battery health (%), and internal temperature (°C). An isolation forest flags these eight:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">#</th>
+<th style="text-align: center;">Hours in use</th>
+<th style="text-align: center;">Alarms per day</th>
+<th style="text-align: center;">Battery health</th>
+<th style="text-align: center;">Temperature</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">520</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">91%</td>
+<td style="text-align: center;">412</td>
+<td></td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">98%</td>
+<td style="text-align: center;">21</td>
+<td>in the storeroom all month</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">744</td>
+<td style="text-align: center;">190</td>
+<td style="text-align: center;">88%</td>
+<td style="text-align: center;">37</td>
+<td>intensive care, one very unstable patient</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">410</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">250%</td>
+<td style="text-align: center;">36</td>
+<td></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">744</td>
+<td style="text-align: center;">42</td>
+<td style="text-align: center;">85%</td>
+<td style="text-align: center;">38</td>
+<td>intensive care, in use all month</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">64</td>
+<td style="text-align: center;">97%</td>
+<td style="text-align: center;">35</td>
+<td>in the nurses' training room, alarms set off on purpose</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">480</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">90%</td>
+<td style="text-align: center;">−40</td>
+<td></td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">610</td>
+<td style="text-align: center;">33</td>
+<td style="text-align: center;">86%</td>
+<td style="text-align: center;">36</td>
+<td>three times its usual alarms since a software update</td>
+</tr>
+</tbody>
+</table>
+<p class="step"><span class="level-badge level-recall">a · Recall · 2</span> Name the three kinds of unusual row, with what each one needs.</p>
+
+<p class="step"><span class="level-badge level-analyse">b · Analyse · 3</span> Sort the eight into the three kinds. What share of the flags are data errors? Which row would capture a cluster of its own if you clustered the monitors?</p>
+
+<p class="step"><span class="level-badge level-transfer">c · Transfer · 3</span> Someone proposes deleting every flagged row automatically each month. Design the checking routine instead, and say what it never does.</p>
+
+<details class="tip">
+<summary>Hint</summary>
+<p>A temperature of −40 °C inside a working monitor is not a reading.</p>
+</details>
+<details class="success">
+<summary>A strong answer</summary>
+<p><strong>a.</strong> Real but rare: correct and unusual; keep it, perhaps treat it separately. A data problem: a value that cannot be true; fix it or flag it. A different process: rows that belong to another question (stored, used for training); set them aside for this analysis.</p>
+<p><strong>b.</strong> Data problems: 1 (412 °C), 4 (250% battery), 7 (−40 °C, almost certainly a "sensor missing" code). Real but rare: 3 and 5 (intensive care), and 8, which is real and important: a possible fault after the update. Different process: 2 (in storage) and 6 (training). Errors: 3 of 8, <strong>37.5%</strong>. Row 1, at 412 °C, is so far from every other monitor that k-means would give it a cluster of its own.</p>
+<p><strong>c.</strong> Rules first, for impossible values (temperature outside a working range, battery above 100%): send those to be fixed at the source. Then the forest, to rank everything else, and a person to look at the top of the list each month and sort it as above. Rows from storage and training are tagged and left out of the analysis; real but rare rows are kept; row 8 becomes a maintenance ticket. It never deletes a row on its own: of these eight, five are real, and one of them is the most useful finding in the table.</p>
+<p><strong>What earns the marks.</strong> a (2): the three kinds and what each needs. b (3): a sensible sorting, 3 of 8, and row 1 as the cluster-capturing row. c (3): rules, model and person in order, what happens to each kind, and no automatic deletion.</p>
+<p><strong>Common wrong turn.</strong> Calling every flagged row an error, or treating row 8 as noise.</p>
+</details>
+<hr />
+<h2 class="section-label" id="after-this-set">After this set<a class="headerlink" href="#after-this-set" title="Permanent link">&para;</a></h2>
+<div class="outcomes">
+  <div class="outcome"><b>Mark yourself step by step.</b> If you lose marks mostly in <b>a</b>, reread the week. If mostly in <b>b</b>, redo the calculation with the formula sheet open. If mostly in <b>c</b>, practise arguing for a choice: without labels, the argument is the answer.</div>
+  <div class="outcome"><b>Change one fact and answer again.</b> A different k, an unscaled column, a different contamination. Step c on the exam is exactly that.</div>
+  <div class="outcome"><b>Try them on your own capstone.</b> If your data has groups or unusual rows, ask cases 3, 6 and 10 of it.</div>
+</div>
+
+<p><strong>Next:</strong> <a href="../block-1/">Block 1 cases</a> · <a href="../block-2/">Block 2 cases</a> · <a href="../formulas/">formula sheet</a> · <a href="../">the exam format</a></p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 23, 2026 13:17:25 UTC">December 23, 2026</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../block-2/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Block 2 cases">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Block 2 cases
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../formulas/" class="md-footer__link md-footer__link--next" aria-label="Next: Formula sheet">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Formula sheet
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; Evis Plaku, Learn it · Build it · Show it
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.path", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.action.edit"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
