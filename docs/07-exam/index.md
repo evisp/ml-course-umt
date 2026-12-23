@@ -52,7 +52,7 @@ Each block adds a bank of cases on what it taught. They are not the exam questio
 <div class="roadmap-track">
   <div class="track-seg seg-1"><span class="track-weeks">Weeks 01–04</span><b>Block 1</b><br>Metrics, costs, missing data, leakage, splits, uncertainty</div>
   <div class="track-seg seg-2"><span class="track-weeks">Weeks 05–08</span><b>Block 2</b><br>Linear models, overfitting, trees, forests, boosting, choosing</div>
-  <div class="track-seg seg-3"><span class="track-weeks">After Block 3</span><b>Block 3</b><br>Clustering, dimensionality reduction, neural networks, systems</div>
+  <div class="track-seg seg-3"><span class="track-weeks">Weeks 09–14</span><b>Block 3</b><br>Clustering, dimensionality reduction, unusual cases, systems</div>
   <div class="track-seg seg-project"><span class="track-weeks">Before the exam</span><b>Mock exam</b><br>Five new cases, timed</div>
 </div>
 

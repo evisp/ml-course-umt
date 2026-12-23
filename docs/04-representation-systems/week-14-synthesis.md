@@ -1,53 +1,12 @@
-# Week 14 — Synthesis & Presentations
+# Week 14 · Presentations
 
-!!! abstract "At a glance"
-    **Block:** $B3
-    **Estimated reading time:** _TBD_
-    **Feeds into:** $P3
-    **Prerequisites:** _TBD_
+<p class="block-sub">Present a complete system, and defend it.</p>
 
-## Why this matters
+!!! info "Being written"
+    This page is published before the week it belongs to. Until then, here is what it covers.
 
-_TBD_
+Capstone presentations, and a review of the exam question bank.
 
-## Learning outcomes
+**Data:** Your capstone
 
-By the end of this week you can:
-
-- [ ] _TBD_
-- [ ] _TBD_
-- [ ] _TBD_
-
-## Core concepts
-
-_TBD_
-
-## Worked example
-
-_TBD_
-
-## Lab
-
-!!! example "Lab task"
-    Applies directly to **$P3**.
-
-    _TBD_
-
-## Common mistakes
-
-!!! warning "Watch out"
-    _TBD_
-
-## Quick reference
-
-| Concept | When to use | Watch out for |
-|---|---|---|
-|  |  |  |
-
-## Summary & next steps
-
-_TBD_
-
-## Resources
-
-_TBD_
+**See also:** [Block 3 overview](index.md)

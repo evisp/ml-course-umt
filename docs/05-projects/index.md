@@ -14,7 +14,7 @@ Each block ends with a project your team builds on real data. Each one is less g
     <b>Project 2 · A model comparison</b>
   </div>
   <div class="track-seg seg-3">
-    <span class="track-weeks">Weeks 10–14</span>
+    <span class="track-weeks">Weeks 9–14</span>
     <b>Project 3 · Capstone</b>
   </div>
 </div>
@@ -47,7 +47,7 @@ Each block ends with a project your team builds on real data. Each one is less g
 
     Your own problem, end to end: framing, pipeline, evaluation, and a deployed model, presented live and defended under questions.
 
-    **Opens in Week 10** · presented in Week 14 · 20 points
+    **Opens in Block 3** · presented in Week 14 · 20 points
 
     [:octicons-arrow-right-24: Project 3](project-3-capstone.md)
 

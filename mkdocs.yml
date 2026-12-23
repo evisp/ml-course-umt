@@ -139,11 +139,13 @@ nav:
 
   - "Representation & Systems":
     - Overview: 04-representation-systems/index.md
-    - "Clustering": 04-representation-systems/week-10-clustering.md
-    - "Dimensionality reduction": 04-representation-systems/week-11-dimensionality-reduction.md
-    - "Bridge to neural networks": 04-representation-systems/week-12-neural-bridge.md
-    - "ML systems & responsibility": 04-representation-systems/week-13-ml-systems.md
-    - "Synthesis & presentations": 04-representation-systems/week-14-synthesis.md
+    - Weeks:
+      - "Clustering": 04-representation-systems/week-09-clustering.md
+      - "Dimensionality reduction": 04-representation-systems/week-10-dimensionality-reduction.md
+      - "Unlabeled data in a real city": 04-representation-systems/week-11-unlabeled-data.md
+      - "From notebook to service": 04-representation-systems/week-12-ml-systems.md
+      - "Capstone studio": 04-representation-systems/week-13-capstone-studio.md
+      - "Presentations": 04-representation-systems/week-14-synthesis.md
 
   - Projects:
     - Overview: 05-projects/index.md

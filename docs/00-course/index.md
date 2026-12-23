@@ -10,11 +10,11 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
     <b>Data &amp; the Pipeline</b>
   </div>
   <div class="track-seg seg-2">
-    <span class="track-weeks">Weeks 5–9</span>
+    <span class="track-weeks">Weeks 5–8</span>
     <b>Models &amp; Optimization</b>
   </div>
   <div class="track-seg seg-3">
-    <span class="track-weeks">Weeks 10–14</span>
+    <span class="track-weeks">Weeks 9–14</span>
     <b>Representation &amp; Systems</b>
   </div>
 </div>
@@ -78,7 +78,7 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
 
 <div class="block-head">
 <span class="block-num">Block 2</span>
-<span class="block-weeks">Weeks 5–9</span>
+<span class="block-weeks">Weeks 5–8</span>
 </div>
 
 ### Models &amp; Optimization
@@ -89,36 +89,29 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
 <div class="week-row">
 <span class="week-num">05</span>
 <div class="week-body">
-<b>Linear models &amp; the loss landscape</b>
-<p>Derive linear and logistic regression from the loss up, and read the coefficients honestly.</p>
+<b>Fit</b>
+<p>Linear and logistic regression as a shape plus a loss, and coefficients read honestly.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">06</span>
 <div class="week-body">
-<b>Optimization</b>
-<p>Implement gradient descent, and diagnose why it stalls or diverges.</p>
+<b>Trees, forests &amp; the gap</b>
+<p>Watch a tree memorise, and close the gap by limiting it or by averaging a forest.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">07</span>
 <div class="week-body">
-<b>Bias, variance &amp; regularization</b>
-<p>Read a learning curve, and reach for ridge or lasso for the right reason.</p>
+<b>Boost</b>
+<p>Trees that fix each other, the learning rate as a step size, and two libraries on an equal budget.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">08</span>
 <div class="week-body">
-<b>Tree-based models</b>
-<p>Tune gradient boosting, and know when it beats a neural network.</p>
-</div>
-</div>
-<div class="week-row">
-<span class="week-num">09</span>
-<div class="week-body">
-<b>Model selection &amp; calibration</b>
-<p>Run nested cross-validation, calibrate probabilities, and handle class imbalance.</p>
+<b>Choose</b>
+<p>Several validation windows, one model chosen for a reason, the test set opened once, and honest probabilities.</p>
 </div>
 </div>
 </div>
@@ -140,7 +133,7 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
 
 <div class="block-head">
 <span class="block-num">Block 3</span>
-<span class="block-weeks">Weeks 10–14</span>
+<span class="block-weeks">Weeks 9–14</span>
 </div>
 
 ### Representation &amp; Systems
@@ -149,37 +142,44 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
 
 <div class="weeks">
 <div class="week-row">
-<span class="week-num">10</span>
+<span class="week-num">09</span>
 <div class="week-body">
 <b>Clustering</b>
-<p>Cluster three ways and defend your choice of <i>k</i> without ground truth.</p>
+<p>Group customers nobody labelled, and defend the scaling, the number of groups and the method.</p>
+</div>
+</div>
+<div class="week-row">
+<span class="week-num">10</span>
+<div class="week-body">
+<b>Dimensionality reduction</b>
+<p>Run PCA on images, decide how many components to keep, and read a t-SNE map without being fooled by it.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">11</span>
 <div class="week-body">
-<b>Dimensionality reduction</b>
-<p>Run PCA via SVD, and read a t-SNE plot without being fooled by it.</p>
+<b>Unlabeled data in a real city</b>
+<p>Find the kinds of listings in a city, and the ones that look like nothing else.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">12</span>
 <div class="week-body">
-<b>Bridge to neural networks</b>
-<p>Build an MLP as stacked linear models, and say honestly when it beats boosting.</p>
+<b>From notebook to service</b>
+<p>Serve a model behind a small app, watch it for drift, and explain a single prediction.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">13</span>
 <div class="week-body">
-<b>ML systems &amp; responsibility</b>
-<p>Serve a model behind an API, and explain a single prediction to someone who is not you.</p>
+<b>Capstone studio</b>
+<p>Build, with reviews of each team's progress.</p>
 </div>
 </div>
 <div class="week-row">
 <span class="week-num">14</span>
 <div class="week-body">
-<b>Synthesis &amp; presentations</b>
+<b>Presentations</b>
 <p>Present a complete system and defend its design under questioning.</p>
 </div>
 </div>
@@ -203,7 +203,7 @@ The sequence is deliberate. You spend the first four weeks barely modelling at a
 Deliberate omissions, so you know where to look instead.
 
 <div class="outcomes">
-  <div class="outcome"><b>Deep learning architectures.</b> CNNs, RNNs, transformers. Covered in your Deep Learning course. Week 12 is the bridge to it.</div>
+  <div class="outcome"><b>Deep learning architectures.</b> CNNs, RNNs, transformers. Covered in your Deep Learning course.</div>
   <div class="outcome"><b>Big data engineering.</b> Spark, distributed training, warehousing. An adjacent discipline with its own course.</div>
   <div class="outcome"><b>Reinforcement learning.</b> Mentioned in Week 1 so you know where it sits on the map, not taught.</div>
 </div>
