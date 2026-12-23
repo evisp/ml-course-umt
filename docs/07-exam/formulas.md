@@ -76,6 +76,23 @@ Larger \(\alpha\) means a simpler model. \(\alpha = 0\) is the unregularised mod
 | Boosting update | \( F_m(x) = F_{m-1}(x) + \eta \, h_m(x) \) | Each round adds a small tree \(h_m\), scaled by the learning rate \(\eta\) |
 | Rounds and step size | halving \(\eta\) roughly doubles the rounds needed | Plan the number of rounds |
 
+## Unlabeled data { .section-label }
+
+| Quantity | Formula | Use it to |
+|---|---|---|
+| Distance between two rows | \( d(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2 + \dots} \) | Decide which rows are close; every column counts in its own units |
+| Cluster centre | the mean of the rows in the cluster | Move a centre in k-means |
+| Inertia | \( \sum \text{(squared distance from each row to its centre)} \) | Measure how tight a clustering is; it always falls as \(k\) grows |
+| Silhouette of a row | \( s = \dfrac{b - a}{\max(a, b)} \), with \(a\) the mean distance to its own cluster and \(b\) to the nearest other one | See whether a row is well placed (near 1), on a border (near 0) or misplaced (negative) |
+| Silhouette of a clustering | the average of \(s\) over all rows | Compare numbers of clusters by separation |
+| Adjusted Rand index | 1 for identical groupings, about 0 for chance agreement | Compare two clusterings, or a clustering with a label kept aside |
+| Explained variance ratio | the share of the total spread carried by one component | See how much a component keeps |
+| Cumulative share | the sum of the first \(k\) ratios | Choose how many components to keep |
+| Score on a component | \( \sum \text{loading} \times \text{standardised value} \) | Place a row along a component |
+| Rebuild | average row \( + \) the scores times the components | See what \(k\) components keep; a large rebuild error marks an unusual row |
+| Storage saving | \( \dfrac{\text{original columns}}{k} \) | Say how much smaller the data becomes |
+| Rows flagged | contamination \( \times \) number of rows | Know in advance how many rows an isolation forest will flag |
+
 ## Comparing and choosing { .section-label }
 
 | Quantity | Formula | Use it to |

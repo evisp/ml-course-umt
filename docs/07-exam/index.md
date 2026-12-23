@@ -74,6 +74,14 @@ Each block adds a bank of cases on what it taught. They are not the exam questio
 
     [:octicons-arrow-right-24: Block 2 cases](block-2.md)
 
+-   :material-shape-outline:{ .lg .middle } **Block 3 · Representation & Systems**
+
+    ---
+
+    Ten cases: distances and scaling, k-means by hand, choosing the number of groups, the silhouette, naming segments, components, reading a t-SNE map, and finding the unusual rows.
+
+    [:octicons-arrow-right-24: Block 3 cases](block-3.md)
+
 -   :material-function-variant:{ .lg .middle } **Formula sheet**
 
     ---
@@ -82,15 +90,9 @@ Each block adds a bank of cases on what it taught. They are not the exam questio
 
     [:octicons-arrow-right-24: Formula sheet](formulas.md)
 
--   :material-timer-outline:{ .lg .middle } **Block 3 and the mock exam**
-
-    ---
-
-    The Block 3 cases are published at the end of Block 3. The mock exam is one full paper to sit under timed conditions.
-
-    *Published before the exam period.*
-
 </div>
+
+The **mock exam**, one full paper of five new cases to sit under timed conditions, is published before the exam period.
 
 ## Situations to expect { .section-label }
 
@@ -107,6 +109,9 @@ Every case starts from one of these. If you can read each kind and say what it t
 | Coefficients, a small tree, or several trees' outputs | Compute one prediction, and say what the model has learned |
 | A scoreboard of models | Decide whether the comparison is fair, and which model to choose |
 | Two intervals, or scores over several periods | Decide whether a difference is real |
+| Rows described by a few columns, or a table of scores for several numbers of clusters | Compute distances, run a step of k-means, choose and defend a number of groups |
+| Explained variance, loadings, or a map of the data | Choose how many components to keep, name a component, say what a map can and cannot show |
+| A list of flagged rows | Sort them into errors, rare cases and other processes, and decide what happens to each |
 
 ## How to prepare { .section-label }
 
