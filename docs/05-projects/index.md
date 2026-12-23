@@ -10,7 +10,7 @@ Each block ends with a project your team builds on real data. Each one is less g
     <b>Project 1 · A validated baseline</b>
   </div>
   <div class="track-seg seg-2">
-    <span class="track-weeks">Weeks 5–9</span>
+    <span class="track-weeks">Weeks 5–8</span>
     <b>Project 2 · A model comparison</b>
   </div>
   <div class="track-seg seg-3">
@@ -35,9 +35,9 @@ Each block ends with a project your team builds on real data. Each one is less g
 
     ---
 
-    Several model families, an equal tuning budget, and an honest claim about which differences are real. Written up in the shape of a short technical report.
+    *Two questions, four teams.* Airbnb prices or a bank's call list. Several model families on an equal tuning budget, and an honest answer to which differences are real, and whether they come from the model or the features.
 
-    **Opens in Week 5** · due end of Week 9 · 20 points
+    **Open now** · due end of Week 8 · 20 points
 
     [:octicons-arrow-right-24: Project 2](project-2-comparison.md)
 
