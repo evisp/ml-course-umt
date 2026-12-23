@@ -778,6 +778,15 @@
   color: var(--course-ink);
 }
 
+/* The course roadmap wraps its week rows in .weeks, which shares the small-caps
+   label style above; the rows themselves read as normal text. */
+.md-typeset .weeks .week-row {
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 400;
+  color: var(--course-ink);
+}
+
 .md-typeset .block-project {
   margin-top: 0.9rem;
   padding: 0.7rem 0.9rem;
